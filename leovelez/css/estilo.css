@@ -233,3 +233,4 @@ blockquote{margin:var(--space-lg) 0;padding-left:var(--space-lg);border-left:2px
 .btn:disabled, button:disabled {opacity:0.55;cursor:not-allowed;transform:none; }
 
 .scroll:hover span, .scroll:focus-within span { animation-play-state: paused; }
+.cinta i { display: inline-block; width: 24px; height: 1px; background: currentColor; opacity: 0.45; font-size: 0; vertical-align: middle; }
