@@ -1,19 +1,9 @@
-/* El fondo: el nombre del local elegido repetido en filas, en el color de ese local */
+/* El fondo: el nombre del local, «Usman Kebab», en filas que se deslizan despacio a un lado y al otro */
 (function () {
   'use strict';
-  var D = window.DATOS; if (!D) return;
-  var COL = ['#efd3d3', '#dcd8d5', '#f3e2a2'];
-  var FONT = '700 26px Arial, Helvetica, sans-serif';
-  var ctx = document.createElement('canvas').getContext('2d'); ctx.font = FONT;
-  function pinta() {
-    var i = +(document.documentElement.getAttribute('data-local') || 0), n = (D.locales[i] || D.locales[0]).n.replace(/[&<>"]/g, '');
-    var w = Math.ceil(ctx.measureText(n).width) + 48, h = 84;
-    var t = function (x, y) { return '<text x="' + x + '" y="' + y + '">' + n + '</text>'; };
-    var svg = '<svg xmlns="http://www.w3.org/2000/svg" width="' + w + '" height="' + h + '"><g font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="26" fill="' + COL[i] + '">' +
-      t(24, 30) + t(24 - w / 2, 72) + t(24 + w / 2, 72) + '</g></svg>';
-    document.body.style.backgroundImage = 'url("data:image/svg+xml,' + encodeURIComponent(svg) + '")';
-    document.body.style.backgroundSize = w + 'px ' + h + 'px';
-  }
-  new MutationObserver(pinta).observe(document.documentElement, { attributes: true, attributeFilter: ['data-local'] });
-  pinta();
+  var f = document.createElement('div'); f.className = 'fondo'; f.setAttribute('aria-hidden', 'true');
+  var palabra = '<span>Usman Kebab</span>', fila = new Array(9).join(palabra), h = '';
+  for (var i = 0; i < 16; i++) h += '<div class="fila' + (i % 2 ? ' al-reves' : '') + '"><div class="fila-in">' + fila + fila + '</div></div>';
+  f.innerHTML = h;
+  document.body.prepend(f);
 })();
