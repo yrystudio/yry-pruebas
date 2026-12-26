@@ -15,6 +15,7 @@
 [data-local="1"] { --local: var(--carbon); --local-ink: var(--blanco); --linea: #cfcac7; --azulejo-t: #f2f1f0; }
 [data-local="2"] { --local: var(--amarillo); --local-ink: var(--carbon); --linea: #f1dc8d; --azulejo-t: #fdf8e6; }
 @font-face { font-family: "Gillius ADF No2 Cond"; src: url("../fuentes/gillius-cond.woff") format("woff"); font-weight: 700; font-display: swap; }
+@font-face { font-family: "Yellowtail"; src: url("../fuentes/yellowtail.woff") format("woff"); font-display: swap; }
 @font-face { font-family: "Albert Sans"; src: url("../fuentes/albertsans.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
 
 body { background-color: var(--azulejo-t); color: var(--carbon); transition: background-color 0.4s; }
@@ -56,6 +57,28 @@ h2 { font-family: var(--f-cartel); font-weight: 700; font-size: clamp(2.75rem, 5
 .f-neon-c .n-c { animation: parpadeo 9s infinite 2s; }
 @keyframes parpadeo { 0%, 92%, 100% { opacity: 1; } 93% { opacity: 0.2; } 95% { opacity: 1; } 96% { opacity: 0.4; } }
 @media (prefers-reduced-motion: reduce) { .f-humo-c span, .f-neon-c g { animation: none; } .f-humo-c span { opacity: 0.6; } }
+
+/* toques a mano */
+.mano { font-family: "Yellowtail", cursive; font-size: 1.75rem; line-height: 1.1; color: var(--rojo); }
+.m-tickets { margin-top: var(--s5); margin-bottom: calc(-1 * var(--s3)); rotate: -3deg; transform-origin: left; }
+.m-tickets::after { content: ""; display: inline-block; width: 34px; height: 22px; margin-left: var(--s2); vertical-align: -8px; background: linear-gradient(var(--rojo), var(--rojo)) 0 4px / 26px 2px no-repeat, linear-gradient(135deg, transparent 45%, var(--rojo) 46% 56%, transparent 57%) 18px 0 / 14px 14px no-repeat; rotate: 70deg; }
+.cinta { position: relative; }
+.cinta::before { content: ""; position: absolute; left: 50%; top: -14px; width: 120px; height: 30px; translate: -50% 0; rotate: -3deg; background: color-mix(in oklab, var(--amarillo) 55%, transparent); z-index: 2; }
+.m-foto { position: absolute; left: -18px; bottom: 26px; padding: var(--s2) var(--s4); background: var(--blanco); border-radius: 8px; rotate: -6deg; box-shadow: 0 6px 18px rgba(30, 27, 26, 0.16); font-size: 1.875rem; }
+.hero-f { rotate: 1.5deg; }
+.pedir { padding-block: var(--s7); }
+.pedir-in { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr); gap: var(--s7); align-items: center; }
+.pasos { margin: var(--s5) 0 0; padding: 0; list-style: none; counter-reset: paso; display: grid; gap: var(--s4); }
+.pasos li { counter-increment: paso; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: var(--s4); align-items: start; font-size: 1.1875rem; max-width: 44ch; }
+.pasos li::before { content: counter(paso); display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; border: 2px solid var(--carbon); font-family: var(--f-cartel); font-size: 1.5rem; }
+.folleto { margin: 0; justify-self: center; width: min(100%, 360px); padding: var(--s3) var(--s3) var(--s6); background: var(--blanco); rotate: -3deg; box-shadow: 0 14px 34px rgba(30, 27, 26, 0.18); }
+.folleto img { width: 100%; height: auto; display: block; }
+.m-folleto { position: absolute; left: 0; right: 0; bottom: var(--s3); text-align: center; color: var(--carbon); }
+.m-fotos { text-align: center; margin-bottom: var(--s4); font-size: 2.25rem; rotate: -2deg; }
+.tira img:nth-child(odd) { rotate: -2deg; }
+.tira img:nth-child(even) { rotate: 2deg; }
+.tira { padding-block: var(--s3); }
+.m-pie { color: var(--amarillo); font-size: 2rem; }
 
 /* barra */
 .top { position: sticky; top: 0; z-index: 30; background: var(--carbon); color: var(--blanco); border-bottom: 4px solid var(--local); transition: border-color 0.4s; }
@@ -152,12 +175,15 @@ h2 { font-family: var(--f-cartel); font-weight: 700; font-size: clamp(2.75rem, 5
   .hero-f { max-width: 460px; }
   .locs { grid-template-columns: minmax(0, 1fr); }
   .its { grid-template-columns: minmax(0, 1fr); }
+  .pedir-in { grid-template-columns: minmax(0, 1fr); }
 }
 @media (max-width: 40rem) {
   .nav { display: none; }
   .langs { margin-left: auto; }
   .tickets { grid-template-columns: minmax(0, 1fr); }
   .logo-h { padding: var(--s5) var(--s4) var(--s4); }
+  .m-foto { left: var(--s3); font-size: 1.5rem; }
+  .hero-f { rotate: 0deg; }
   .tabs { top: 68px; }
 }
 @media (prefers-reduced-motion: reduce) { .btn, .tickets button, .top, .resenas { transition: none; } }

@@ -3,7 +3,7 @@
   'use strict';
   var COL = ['#e6bcbc', '#cfc9c5', '#ecd27a'];
   var FUERTE = ['#9b1b1e', '#1e1b1a', '#c99a00'];
-  var tipo = (new URLSearchParams(location.search).get('fondo') || 'papel').toLowerCase();
+  var tipo = (new URLSearchParams(location.search).get('fondo') || 'humo').toLowerCase();
   var B = document.body, H = document.documentElement;
   B.classList.add('f-' + tipo);
   function loc() { return +(H.getAttribute('data-local') || 0); }

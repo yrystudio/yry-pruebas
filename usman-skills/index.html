@@ -10,7 +10,7 @@
 <meta name="theme-color" content="#9b1b1e">
 <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
 <link rel="preload" href="fuentes/gillius-cond.woff" as="font" type="font/woff" crossorigin>
-<link rel="stylesheet" href="css/estilo.css?v=9">
+<link rel="stylesheet" href="css/estilo.css?v=10">
 </head>
 <body>
 <a class="salta" href="#carta" data-i="saltar">Ir a la carta</a>
@@ -24,7 +24,8 @@
 <section class="hero"><div class="wrap hero-in">
 <div class="hero-t">
 <h1 class="logo-h"><img src="img/logo.svg" alt="Usman Döner, The Best Quality Food" width="1089" height="185" fetchpriority="high"></h1>
-<p class="lead" data-tr='{"es":"Döner, dürüm y platos de kebab con carne halal, de 12:00 a 00:00 todos los días.","en":"Döner, dürüm and kebab plates with halal meat, 12:00 to 00:00 every day.","fr":"Döner, dürüm et assiettes kebab à la viande halal, de 12h à minuit tous les jours.","de":"Döner, Dürüm und Kebab-Teller mit Halal-Fleisch, täglich von 12:00 bis 00:00."}'>Döner, dürüm y platos de kebab con carne halal, de 12:00 a 00:00 todos los días.</p>
+<p class="lead" data-tr="{&quot;es&quot;: &quot;Döner, dürüm y platos de kebab con carne halal, en tres locales de Arrecife. Abrimos todos los días de 12:00 a 00:00.&quot;, &quot;en&quot;: &quot;Döner, dürüm and kebab plates with halal meat, in three places in Arrecife. Open every day from 12:00 to 00:00.&quot;, &quot;fr&quot;: &quot;Döner, dürüm et assiettes kebab à la viande halal, dans trois adresses d’Arrecife. Ouvert tous les jours de 12h à minuit.&quot;, &quot;de&quot;: &quot;Döner, Dürüm und Kebab-Teller mit Halal-Fleisch, in drei Lokalen in Arrecife. Täglich von 12:00 bis 00:00 geöffnet.&quot;}">Döner, dürüm y platos de kebab con carne halal, en tres locales de Arrecife. Abrimos todos los días de 12:00 a 00:00.</p>
+<p class="mano m-tickets" data-tr="{&quot;es&quot;: &quot;¿Cuál te pilla más cerca?&quot;, &quot;en&quot;: &quot;Which one is closest to you?&quot;, &quot;fr&quot;: &quot;Lequel est le plus proche ?&quot;, &quot;de&quot;: &quot;Welches ist am nächsten?&quot;}">¿Cuál te pilla más cerca?</p>
 <div class="tickets" role="group" aria-label="Elige tu local">
 <button type="button" data-loc="0" aria-pressed="true"><b>León y Castillo</b><span>C. León y Castillo, 84</span></button>
 <button type="button" data-loc="1" aria-pressed="false"><b>Rambla Medular</b><span>Rambla Medular, 75</span></button>
@@ -33,17 +34,26 @@
 <p class="est js-est"></p>
 <div class="bts"><a class="btn btn-a js-tel" href="#donde"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span class="js-tel-t">828 71 32 95</span></a><a class="btn js-mapa" href="#donde" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg><span data-i="llegar">Cómo llegar</span></a></div>
 </div>
-<figure class="hero-f"><img src="img/portada.jpg" alt="Dürüm de Usman Kebab con carne, lechuga, tomate y cebolla" width="1079" height="1157"></figure>
+<figure class="hero-f cinta"><img src="img/portada.jpg" alt="Dürüm de Usman Kebab con carne, lechuga, tomate y cebolla" width="1079" height="1157"><figcaption class="mano m-foto"><span data-tr="{&quot;es&quot;: &quot;Dürüm kebab, 5,95 €&quot;, &quot;en&quot;: &quot;Dürüm kebab, €5.95&quot;, &quot;fr&quot;: &quot;Dürüm kebab, 5,95 €&quot;, &quot;de&quot;: &quot;Dürüm Kebab, 5,95 €&quot;}">Dürüm kebab, 5,95 €</span></figcaption></figure>
 </div></section>
 
 <section class="carta" id="carta"><div class="wrap">
-<div class="carta-h"><h2 data-i="carta">Carta</h2><p data-tr='{"es":"Del 1 al 12. Pide por el número, como en el mostrador.","en":"From 1 to 12. Order by number, just like at the counter.","fr":"Du 1 au 12. Commandez par numéro, comme au comptoir.","de":"Von 1 bis 12. Bestellen Sie nach Nummer, wie an der Theke."}'>Del 1 al 12. Pide por el número, como en el mostrador.</p></div>
+<div class="carta-h"><h2><span data-tr="{&quot;es&quot;: &quot;Qué te ponemos&quot;, &quot;en&quot;: &quot;What can we get you&quot;, &quot;fr&quot;: &quot;Qu’est-ce qu’on vous sert&quot;, &quot;de&quot;: &quot;Was darf es sein&quot;}">Qué te ponemos</span></h2><p data-tr="{&quot;es&quot;: &quot;Pide por el número, como en el mostrador. Si lo quieres solo de carne, XXL o con queso, dínoslo al pedir.&quot;, &quot;en&quot;: &quot;Order by number, just like at the counter. If you want meat only, XXL or with cheese, just tell us.&quot;, &quot;fr&quot;: &quot;Commandez par numéro, comme au comptoir. Viande seule, XXL ou avec fromage : dites-le-nous.&quot;, &quot;de&quot;: &quot;Bestellen Sie nach Nummer, wie an der Theke. Nur Fleisch, XXL oder mit Käse? Sagen Sie es uns einfach.&quot;}">Pide por el número, como en el mostrador. Si lo quieres solo de carne, XXL o con queso, dínoslo al pedir.</p></div>
 <div class="tabs"><div class="ctabs" id="ctabs" role="group" aria-label="Apartados"></div></div>
 <div class="menu" id="menu" aria-live="polite"></div>
 <p class="carta-nota" data-tr='{"es":"Solo carne +1 €, XXL +1,50 €, queso +0,50 €, sin lechuga +1 €. Toda nuestra carne es halal.","en":"Meat only +€1, XXL +€1.50, cheese +€0.50, no lettuce +€1. All our meat is halal.","fr":"Viande seule +1 €, XXL +1,50 €, fromage +0,50 €, sans salade +1 €. Toute notre viande est halal.","de":"Nur Fleisch +1 €, XXL +1,50 €, Käse +0,50 €, ohne Salat +1 €. Unser ganzes Fleisch ist halal."}'>Solo carne +1 €, XXL +1,50 €, queso +0,50 €, sin lechuga +1 €. Toda nuestra carne es halal.</p>
 </div></section>
 
-<section class="fotos" aria-label="Fotos"><div class="tira">
+<section class="pedir"><div class="wrap pedir-in">
+<div class="pedir-t"><h2><span data-tr="{&quot;es&quot;: &quot;Pedir es así de fácil&quot;, &quot;en&quot;: &quot;Ordering is this easy&quot;, &quot;fr&quot;: &quot;Commander, c’est simple&quot;, &quot;de&quot;: &quot;So einfach bestellen Sie&quot;}">Pedir es así de fácil</span></h2>
+<ol class="pasos">
+<li><span data-tr="{&quot;es&quot;: &quot;Elige tu número en la carta.&quot;, &quot;en&quot;: &quot;Pick your number from the menu.&quot;, &quot;fr&quot;: &quot;Choisissez votre numéro dans la carte.&quot;, &quot;de&quot;: &quot;Wählen Sie Ihre Nummer auf der Karte.&quot;}">Elige tu número en la carta.</span></li>
+<li><span data-tr="{&quot;es&quot;: &quot;Pídelo en el mostrador o llama al local que te pille más cerca.&quot;, &quot;en&quot;: &quot;Order it at the counter or call the place closest to you.&quot;, &quot;fr&quot;: &quot;Commandez au comptoir ou appelez l’adresse la plus proche.&quot;, &quot;de&quot;: &quot;Bestellen Sie an der Theke oder rufen Sie das nächste Lokal an.&quot;}">Pídelo en el mostrador o llama al local que te pille más cerca.</span></li>
+<li><span data-tr="{&quot;es&quot;: &quot;¿Solo carne, XXL, con queso o sin lechuga? Dínoslo y te lo preparamos así.&quot;, &quot;en&quot;: &quot;Meat only, XXL, with cheese or no lettuce? Tell us and we’ll make it that way.&quot;, &quot;fr&quot;: &quot;Viande seule, XXL, avec fromage ou sans salade ? Dites-le et on le prépare comme ça.&quot;, &quot;de&quot;: &quot;Nur Fleisch, XXL, mit Käse oder ohne Salat? Sagen Sie es uns und wir machen es so.&quot;}">¿Solo carne, XXL, con queso o sin lechuga? Dínoslo y te lo preparamos así.</span></li>
+</ol></div>
+<figure class="folleto cinta"><img src="img/folleto.jpg" alt="El folleto de Usman Döner con la carta numerada" width="900" height="1230" loading="lazy"><figcaption class="mano m-folleto"><span data-tr="{&quot;es&quot;: &quot;Nuestro folleto&quot;, &quot;en&quot;: &quot;Our flyer&quot;, &quot;fr&quot;: &quot;Notre dépliant&quot;, &quot;de&quot;: &quot;Unser Flyer&quot;}">Nuestro folleto</span></figcaption></figure>
+</div></section>
+<section class="fotos" aria-label="Fotos"><p class="mano m-fotos" data-tr="{&quot;es&quot;: &quot;Así sale del mostrador&quot;, &quot;en&quot;: &quot;Straight from the counter&quot;, &quot;fr&quot;: &quot;Tout droit du comptoir&quot;, &quot;de&quot;: &quot;Frisch von der Theke&quot;}">Así sale del mostrador</p><div class="tira">
 <img src="img/foto-1.jpg" alt="Tres kebabs de Usman con carne y verduras" width="1080" height="1080" loading="lazy">
 <img src="img/foto-2.jpg" alt="Cinco dürüm de Usman abiertos en la mesa" width="1080" height="607" loading="lazy">
 <img src="img/foto-7.jpg" alt="Döner kebab con patatas fritas y refrescos" width="1200" height="1604" loading="lazy">
@@ -52,21 +62,22 @@
 </div></section>
 
 <section class="donde" id="donde"><div class="wrap">
-<div class="carta-h"><h2 data-i="donde">Dónde estamos</h2><p data-tr='{"es":"Tres locales en Arrecife, los tres abiertos todos los días.","en":"Three places in Arrecife, all open every day.","fr":"Trois adresses à Arrecife, ouvertes tous les jours.","de":"Drei Lokale in Arrecife, alle täglich geöffnet."}'>Tres locales en Arrecife, los tres abiertos todos los días.</p></div>
+<div class="carta-h"><h2><span data-tr="{&quot;es&quot;: &quot;Pásate por cualquiera de los tres&quot;, &quot;en&quot;: &quot;Drop by any of the three&quot;, &quot;fr&quot;: &quot;Passez dans l’une des trois adresses&quot;, &quot;de&quot;: &quot;Kommen Sie in eines der drei Lokale&quot;}">Pásate por cualquiera de los tres</span></h2><p data-tr="{&quot;es&quot;: &quot;Los tres abren todos los días de 12:00 a 00:00.&quot;, &quot;en&quot;: &quot;All three are open every day from 12:00 to 00:00.&quot;, &quot;fr&quot;: &quot;Les trois sont ouverts tous les jours de 12h à minuit.&quot;, &quot;de&quot;: &quot;Alle drei täglich von 12:00 bis 00:00 geöffnet.&quot;}">Los tres abren todos los días de 12:00 a 00:00.</p></div>
 <div class="locs" id="locs"></div>
 </div></section>
 
 <section class="resenas"><div class="wrap res-in">
-<div><h2 data-i="resT">¿Te ha gustado?</h2><p data-i="resD">Tu reseña en Google nos ayuda muchísimo.</p></div>
+<div><h2><span data-tr="{&quot;es&quot;: &quot;¿Qué tal estaba?&quot;, &quot;en&quot;: &quot;How was it?&quot;, &quot;fr&quot;: &quot;C’était comment ?&quot;, &quot;de&quot;: &quot;Wie hat es geschmeckt?&quot;}">¿Qué tal estaba?</span></h2><p data-tr="{&quot;es&quot;: &quot;Si te ha gustado, cuéntalo en Google. A un negocio de barrio le ayuda muchísimo.&quot;, &quot;en&quot;: &quot;If you liked it, say so on Google. It helps a local shop a lot.&quot;, &quot;fr&quot;: &quot;Si vous avez aimé, dites-le sur Google. Ça aide beaucoup un commerce de quartier.&quot;, &quot;de&quot;: &quot;Wenn es Ihnen geschmeckt hat, schreiben Sie es auf Google. Das hilft einem kleinen Laden sehr.&quot;}">Si te ha gustado, cuéntalo en Google. A un negocio de barrio le ayuda muchísimo.</p></div>
 <div class="bts"><a class="btn btn-a js-resena" href="#" target="_blank" rel="noopener" data-i="resB">Escribir una reseña</a><a class="btn js-verres" href="#" target="_blank" rel="noopener" data-i="resV">Ver las reseñas</a></div>
 </div></section>
 </main>
 <footer class="pie"><div class="wrap pie-in">
 <img src="img/logo.svg" alt="Usman Döner" width="1089" height="185" loading="lazy">
+<p class="mano m-pie"><span data-tr="{&quot;es&quot;: &quot;Hasta pronto&quot;, &quot;en&quot;: &quot;See you soon&quot;, &quot;fr&quot;: &quot;À bientôt&quot;, &quot;de&quot;: &quot;Bis bald&quot;}">Hasta pronto</span></p>
 <p>© <span id="y">2026</span> Usman Kebab, Arrecife</p>
 </div></footer>
 <script src="js/datos.js"></script>
 <script src="js/app.js"></script>
-<script src="js/fondo.js?v=9"></script>
+<script src="js/fondo.js?v=10"></script>
 </body>
 </html>
