@@ -22,5 +22,5 @@
 
   --h1: 60px; --h2: 44px; --r: 18px; --rb: 999px;
 
-  --card-bg: #FFFFFF; --body: 'Nunito', system-ui, sans-serif;
+  --card-bg: oklch(99.2% 0.004 80); --body: 'Nunito', system-ui, sans-serif;
 }

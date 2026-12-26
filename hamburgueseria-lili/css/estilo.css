@@ -473,3 +473,13 @@ section[id]{scroll-margin-top:76px}
 .pd-dr h3 { font-weight: 700; }
 .btn, .btn-a, .pd-pn, .pd-add, .top-cta { box-shadow: none; }
 .btn:active, .pd-pn:active { transform: translateY(1px); }
+
+/* cesta: la nota siempre debajo del nombre; la barra de pedido no se mueve al pulsarla */
+.pd-ls li { align-items: start; }
+.pd-ln { display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-3xs); min-width: 0; }
+.pd-ln .pd-nt { display: block; margin: 0; }
+.pd-ln .pd-nb { display: inline-flex; margin-top: var(--space-xs); }
+.pd-ls li > b { white-space: nowrap; padding-top: var(--space-2xs); }
+.pd-bar, .pd-bar:hover, .pd-bar:focus, .pd-bar:active { transform: translateX(-50%); transition: none; }
+.pd-bar:active { filter: brightness(0.94); }
+.pd-bar span, .pd-bar b { white-space: nowrap; }
