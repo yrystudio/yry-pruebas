@@ -17,7 +17,7 @@
 @font-face { font-family: "Gillius ADF No2 Cond"; src: url("../fuentes/gillius-cond.woff") format("woff"); font-weight: 700; font-display: swap; }
 @font-face { font-family: "Albert Sans"; src: url("../fuentes/albertsans.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
 
-body { background-color: var(--azulejo-t); background-image: linear-gradient(var(--linea) 1px, transparent 1px), linear-gradient(90deg, var(--linea) 1px, transparent 1px); background-size: 56px 56px; color: var(--carbon); transition: background-color 0.4s; }
+body { background-color: var(--azulejo-t); color: var(--carbon); transition: background-color 0.4s; }
 .wrap { width: 100%; max-width: var(--container); margin-inline: auto; padding-inline: var(--gutter); }
 .salta { position: absolute; left: var(--s4); top: -100px; z-index: 50; background: var(--carbon); color: var(--blanco); padding: var(--s2) var(--s4); border-radius: var(--r-btn); }
 .salta:focus-visible { top: var(--s4); }
