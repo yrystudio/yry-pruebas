@@ -1,0 +1,758 @@
+{
+ "v": 1,
+ "cats": [
+  {
+   "id": "tacos",
+   "n": {
+    "es": "French tacos",
+    "en": "French tacos",
+    "fr": "Tacos français",
+    "de": "French Tacos"
+   },
+   "items": [
+    {
+     "id": "tacos-tacos-de-fingers-de-pollo",
+     "n": "Tacos de fingers de pollo",
+     "p": 9.3,
+     "on": true,
+     "d": {
+      "es": "Con papas fritas",
+      "en": "With fries",
+      "fr": "Avec frites",
+      "de": "Mit Pommes"
+     },
+     "nt": {
+      "es": "",
+      "en": "Chicken fingers tacos",
+      "fr": "Tacos fingers de poulet",
+      "de": "Tacos mit Chicken Fingers"
+     }
+    },
+    {
+     "id": "tacos-tacos-de-pollo",
+     "n": "Tacos de pollo",
+     "p": 8.8,
+     "on": true,
+     "d": {
+      "es": "Con papas fritas",
+      "en": "With fries",
+      "fr": "Avec frites",
+      "de": "Mit Pommes"
+     },
+     "nt": {
+      "es": "",
+      "en": "Chicken tacos",
+      "fr": "Tacos poulet",
+      "de": "Tacos mit Hähnchen"
+     },
+     "top": true
+    },
+    {
+     "id": "tacos-tacos-de-carne",
+     "n": "Tacos de carne",
+     "p": 9.5,
+     "on": true,
+     "d": {
+      "es": "Con papas fritas",
+      "en": "With fries",
+      "fr": "Avec frites",
+      "de": "Mit Pommes"
+     },
+     "nt": {
+      "es": "",
+      "en": "Beef tacos",
+      "fr": "Tacos viande",
+      "de": "Tacos mit Rindfleisch"
+     }
+    },
+    {
+     "id": "tacos-tacos-mixto",
+     "n": "Tacos mixto",
+     "p": 9.8,
+     "on": true,
+     "d": {
+      "es": "Con papas fritas",
+      "en": "With fries",
+      "fr": "Avec frites",
+      "de": "Mit Pommes"
+     },
+     "nt": {
+      "es": "",
+      "en": "Mixed tacos",
+      "fr": "Tacos mixte",
+      "de": "Tacos gemischt"
+     }
+    }
+   ]
+  },
+  {
+   "id": "burritos",
+   "n": {
+    "es": "Burritos",
+    "en": "Burritos",
+    "fr": "Burritos",
+    "de": "Burritos"
+   },
+   "items": [
+    {
+     "id": "burritos-burrito-de-pollo",
+     "n": "Burrito de pollo",
+     "p": 9.0,
+     "on": true,
+     "d": {
+      "es": "Con papas fritas",
+      "en": "With fries",
+      "fr": "Avec frites",
+      "de": "Mit Pommes"
+     },
+     "nt": {
+      "es": "",
+      "en": "Chicken burrito",
+      "fr": "Burrito poulet",
+      "de": "Hähnchen-Burrito"
+     }
+    },
+    {
+     "id": "burritos-burrito-de-carne",
+     "n": "Burrito de carne",
+     "p": 9.5,
+     "on": true,
+     "d": {
+      "es": "Con papas fritas",
+      "en": "With fries",
+      "fr": "Avec frites",
+      "de": "Mit Pommes"
+     },
+     "nt": {
+      "es": "",
+      "en": "Beef burrito",
+      "fr": "Burrito viande",
+      "de": "Rindfleisch-Burrito"
+     }
+    },
+    {
+     "id": "burritos-burrito-mixto",
+     "n": "Burrito mixto",
+     "p": 10.0,
+     "on": true,
+     "d": {
+      "es": "Con papas fritas",
+      "en": "With fries",
+      "fr": "Avec frites",
+      "de": "Mit Pommes"
+     },
+     "nt": {
+      "es": "",
+      "en": "Mixed burrito",
+      "fr": "Burrito mixte",
+      "de": "Gemischter Burrito"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hamburguesas",
+   "n": {
+    "es": "Hamburguesas",
+    "en": "Burgers",
+    "fr": "Burgers",
+    "de": "Burger"
+   },
+   "items": [
+    {
+     "id": "hamburguesas-hamburguesa-de-carne-100-vacuno-halal",
+     "n": "Hamburguesa de carne 100 % vacuno (halal)",
+     "p": 9.5,
+     "on": true,
+     "d": {
+      "es": "Tomate, lechuga, queso, huevo, mayonesa, kétchup y papas fritas",
+      "en": "Tomato, lettuce, cheese, egg, mayonnaise, ketchup and fries",
+      "fr": "Tomate, salade, fromage, œuf, mayonnaise, ketchup et frites",
+      "de": "Tomate, Salat, Käse, Ei, Mayonnaise, Ketchup und Pommes"
+     },
+     "nt": {
+      "es": "",
+      "en": "100% beef burger (halal)",
+      "fr": "Burger 100 % bœuf (halal)",
+      "de": "100 % Rindfleisch-Burger (halal)"
+     },
+     "top": true
+    },
+    {
+     "id": "hamburguesas-hamburguesa-de-pollo-crispy-halal",
+     "n": "Hamburguesa de pollo crispy (halal)",
+     "p": 9.0,
+     "on": true,
+     "d": {
+      "es": "Tomate, lechuga, queso, huevo, mayonesa, kétchup y papas fritas",
+      "en": "Tomato, lettuce, cheese, egg, mayonnaise, ketchup and fries",
+      "fr": "Tomate, salade, fromage, œuf, mayonnaise, ketchup et frites",
+      "de": "Tomate, Salat, Käse, Ei, Mayonnaise, Ketchup und Pommes"
+     },
+     "nt": {
+      "es": "",
+      "en": "Crispy chicken burger (halal)",
+      "fr": "Burger poulet croustillant (halal)",
+      "de": "Crispy-Chicken-Burger (halal)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "bocadillos",
+   "n": {
+    "es": "Bocadillos",
+    "en": "Sandwiches",
+    "fr": "Sandwichs",
+    "de": "Sandwiches"
+   },
+   "items": [
+    {
+     "id": "bocadillos-bocadillo-de-pollo-completo-halal",
+     "n": "Bocadillo de pollo completo (halal)",
+     "p": 8.3,
+     "on": true,
+     "d": {
+      "es": "Tomate, lechuga, queso, huevo, mayonesa, kétchup y papas fritas",
+      "en": "Tomato, lettuce, cheese, egg, mayonnaise, ketchup and fries",
+      "fr": "Tomate, salade, fromage, œuf, mayonnaise, ketchup et frites",
+      "de": "Tomate, Salat, Käse, Ei, Mayonnaise, Ketchup und Pommes"
+     },
+     "nt": {
+      "es": "",
+      "en": "Chicken sandwich (halal)",
+      "fr": "Sandwich poulet complet (halal)",
+      "de": "Hähnchen-Sandwich komplett (halal)"
+     }
+    },
+    {
+     "id": "bocadillos-bocadillo-de-carne-picada-100-vacuno-halal",
+     "n": "Bocadillo de carne picada 100 % vacuno (halal)",
+     "p": 8.5,
+     "on": true,
+     "d": {
+      "es": "Tomate, lechuga, queso, huevo, mayonesa, kétchup y papas fritas",
+      "en": "Tomato, lettuce, cheese, egg, mayonnaise, ketchup and fries",
+      "fr": "Tomate, salade, fromage, œuf, mayonnaise, ketchup et frites",
+      "de": "Tomate, Salat, Käse, Ei, Mayonnaise, Ketchup und Pommes"
+     },
+     "nt": {
+      "es": "",
+      "en": "100% minced beef sandwich (halal)",
+      "fr": "Sandwich viande hachée 100 % bœuf (halal)",
+      "de": "Sandwich mit 100 % Rinderhack (halal)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "platos",
+   "n": {
+    "es": "Platos combinados",
+    "en": "Combo plates",
+    "fr": "Assiettes",
+    "de": "Tellergerichte"
+   },
+   "items": [
+    {
+     "id": "platos-plato-de-pechuga-de-pollo",
+     "n": "Plato de pechuga de pollo",
+     "p": 10.0,
+     "on": true,
+     "d": {
+      "es": "Con papas fritas y ensalada",
+      "en": "With fries and salad",
+      "fr": "Avec frites et salade",
+      "de": "Mit Pommes und Salat"
+     },
+     "nt": {
+      "es": "",
+      "en": "Chicken breast plate",
+      "fr": "Assiette blanc de poulet",
+      "de": "Hähnchenbrust-Teller"
+     }
+    },
+    {
+     "id": "platos-plato-kefta-carne-picada",
+     "n": "Plato kefta (carne picada)",
+     "p": 10.5,
+     "on": true,
+     "d": {
+      "es": "Con papas fritas y ensalada",
+      "en": "With fries and salad",
+      "fr": "Avec frites et salade",
+      "de": "Mit Pommes und Salat"
+     },
+     "nt": {
+      "es": "",
+      "en": "Kefta plate (minced beef)",
+      "fr": "Assiette kefta (viande hachée)",
+      "de": "Kefta-Teller (Hackfleisch)"
+     }
+    },
+    {
+     "id": "platos-plato-mixto",
+     "n": "Plato mixto",
+     "p": 11.0,
+     "on": true,
+     "d": {
+      "es": "Con papas fritas y ensalada",
+      "en": "With fries and salad",
+      "fr": "Avec frites et salade",
+      "de": "Mit Pommes und Salat"
+     },
+     "nt": {
+      "es": "",
+      "en": "Mixed plate",
+      "fr": "Assiette mixte",
+      "de": "Gemischter Teller"
+     }
+    }
+   ]
+  },
+  {
+   "id": "picoteo",
+   "n": {
+    "es": "Picoteo",
+    "en": "Sides & snacks",
+    "fr": "À grignoter",
+    "de": "Snacks"
+   },
+   "items": [
+    {
+     "id": "picoteo-papas-alhambra",
+     "n": "Papas Alhambra",
+     "p": 7.5,
+     "on": true,
+     "d": {
+      "es": "Papas fritas, fingers de pollo, queso rallado y salsa algerienne. ¡Recomendable!",
+      "en": "Fries, chicken fingers, grated cheese and Algerian sauce. Our favourite!",
+      "fr": "Frites, fingers de poulet, fromage râpé et sauce algérienne. Notre préférée !",
+      "de": "Pommes, Chicken Fingers, geriebener Käse und algerische Sauce. Unsere Empfehlung!"
+     },
+     "top": true
+    },
+    {
+     "id": "picoteo-alitas-de-pollo-bbq",
+     "n": "Alitas de pollo (BBQ)",
+     "p": 5.8,
+     "on": true,
+     "nt": {
+      "es": "",
+      "en": "BBQ chicken wings",
+      "fr": "Ailes de poulet (BBQ)",
+      "de": "Chicken Wings (BBQ)"
+     }
+    },
+    {
+     "id": "picoteo-fingers-de-pollo",
+     "n": "Fingers de pollo",
+     "p": 6.8,
+     "on": true,
+     "nt": {
+      "es": "",
+      "en": "Chicken fingers",
+      "fr": "Fingers de poulet",
+      "de": "Chicken Fingers"
+     }
+    },
+    {
+     "id": "picoteo-salchipapas",
+     "n": "Salchipapas",
+     "p": 6.5,
+     "on": true,
+     "d": {
+      "es": "Salchichas y papas fritas",
+      "en": "Sausages and fries",
+      "fr": "Saucisses et frites",
+      "de": "Würstchen und Pommes"
+     }
+    },
+    {
+     "id": "picoteo-papas-fritas-con-atun-y-queso",
+     "n": "Papas fritas con atún y queso",
+     "p": 5.5,
+     "on": true,
+     "nt": {
+      "es": "",
+      "en": "Fries with tuna and cheese",
+      "fr": "Frites thon et fromage",
+      "de": "Pommes mit Thunfisch und Käse"
+     }
+    },
+    {
+     "id": "picoteo-papas-fritas-con-queso",
+     "n": "Papas fritas con queso",
+     "p": 4.5,
+     "on": true,
+     "nt": {
+      "es": "",
+      "en": "Cheese fries",
+      "fr": "Frites au fromage",
+      "de": "Pommes mit Käse"
+     }
+    },
+    {
+     "id": "picoteo-papas-fritas",
+     "n": "Papas fritas",
+     "p": 4.0,
+     "on": true,
+     "nt": {
+      "es": "",
+      "en": "Fries",
+      "fr": "Frites",
+      "de": "Pommes"
+     }
+    },
+    {
+     "id": "picoteo-extra-de-papas-fritas",
+     "n": "Extra de papas fritas",
+     "p": 1.5,
+     "on": true,
+     "nt": {
+      "es": "",
+      "en": "Extra fries",
+      "fr": "Supplément frites",
+      "de": "Extra Pommes"
+     }
+    }
+   ]
+  },
+  {
+   "id": "batidos",
+   "n": {
+    "es": "Batidos",
+    "en": "Milkshakes & smoothies",
+    "fr": "Milk-shakes et smoothies",
+    "de": "Shakes & Smoothies"
+   },
+   "items": [
+    {
+     "id": "batidos-batido-alhambra",
+     "n": "Batido Alhambra",
+     "p": 5.0,
+     "on": true,
+     "d": {
+      "es": "Aguacate, plátano y leche",
+      "en": "Avocado, banana and milk",
+      "fr": "Avocat, banane et lait",
+      "de": "Avocado, Banane und Milch"
+     },
+     "top": true
+    },
+    {
+     "id": "batidos-batido-guelmim64",
+     "n": "Batido Guelmim64",
+     "p": 5.0,
+     "on": true,
+     "d": {
+      "es": "Aguacate, plátano y zumo de naranja",
+      "en": "Avocado, banana and orange juice",
+      "fr": "Avocat, banane et jus d’orange",
+      "de": "Avocado, Banane und Orangensaft"
+     }
+    },
+    {
+     "id": "batidos-batido-agadir",
+     "n": "Batido Agadir",
+     "p": 5.0,
+     "on": true,
+     "d": {
+      "es": "Mango, plátano y leche",
+      "en": "Mango, banana and milk",
+      "fr": "Mangue, banane et lait",
+      "de": "Mango, Banane und Milch"
+     }
+    },
+    {
+     "id": "batidos-batido-marrakech",
+     "n": "Batido Marrakech",
+     "p": 5.0,
+     "on": true,
+     "d": {
+      "es": "Mango, piña y zumo de naranja",
+      "en": "Mango, pineapple and orange juice",
+      "fr": "Mangue, ananas et jus d’orange",
+      "de": "Mango, Ananas und Orangensaft"
+     }
+    },
+    {
+     "id": "batidos-batido-casablanca",
+     "n": "Batido Casablanca",
+     "p": 5.0,
+     "on": true,
+     "d": {
+      "es": "Mango, plátano y zumo de naranja",
+      "en": "Mango, banana and orange juice",
+      "fr": "Mangue, banane et jus d’orange",
+      "de": "Mango, Banane und Orangensaft"
+     }
+    },
+    {
+     "id": "batidos-batido-tanger",
+     "n": "Batido Tanger",
+     "p": 5.0,
+     "on": true,
+     "d": {
+      "es": "Fresa, plátano y leche",
+      "en": "Strawberry, banana and milk",
+      "fr": "Fraise, banane et lait",
+      "de": "Erdbeere, Banane und Milch"
+     }
+    },
+    {
+     "id": "batidos-batido-tetouan",
+     "n": "Batido Tetouan",
+     "p": 5.0,
+     "on": true,
+     "d": {
+      "es": "Fresa, plátano, mango, piña y zumo de naranja",
+      "en": "Strawberry, banana, mango, pineapple and orange juice",
+      "fr": "Fraise, banane, mangue, ananas et jus d’orange",
+      "de": "Erdbeere, Banane, Mango, Ananas und Orangensaft"
+     }
+    }
+   ]
+  },
+  {
+   "id": "te",
+   "n": {
+    "es": "Té moruno",
+    "en": "Moroccan mint tea",
+    "fr": "Thé à la menthe",
+    "de": "Marokkanischer Minztee"
+   },
+   "items": [
+    {
+     "id": "te-te-moruno-vaso",
+     "n": "Té moruno (vaso)",
+     "p": 2.0,
+     "on": true,
+     "d": {
+      "es": "Té verde con hierbabuena, como en Marruecos",
+      "en": "Green tea with fresh mint, Moroccan style",
+      "fr": "Thé vert à la menthe fraîche, comme au Maroc",
+      "de": "Grüner Tee mit frischer Minze, wie in Marokko"
+     },
+     "nt": {
+      "es": "",
+      "en": "Moroccan mint tea (glass)",
+      "fr": "Thé à la menthe (verre)",
+      "de": "Minztee (Glas)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "refrescos",
+   "n": {
+    "es": "Refrescos",
+    "en": "Soft drinks",
+    "fr": "Boissons fraîches",
+    "de": "Erfrischungsgetränke"
+   },
+   "items": [
+    {
+     "id": "refrescos-coca-cola",
+     "n": "Coca-Cola",
+     "p": 2.5,
+     "on": true
+    },
+    {
+     "id": "refrescos-coca-cola-zero",
+     "n": "Coca-Cola Zero",
+     "p": 2.5,
+     "on": true
+    },
+    {
+     "id": "refrescos-fanta-naranja",
+     "n": "Fanta naranja",
+     "p": 2.5,
+     "on": true,
+     "nt": {
+      "es": "",
+      "en": "Fanta orange",
+      "fr": "Fanta orange",
+      "de": "Fanta Orange"
+     }
+    },
+    {
+     "id": "refrescos-fanta-limon",
+     "n": "Fanta limón",
+     "p": 2.5,
+     "on": true,
+     "nt": {
+      "es": "",
+      "en": "Fanta lemon",
+      "fr": "Fanta citron",
+      "de": "Fanta Zitrone"
+     }
+    },
+    {
+     "id": "refrescos-sprite",
+     "n": "Sprite",
+     "p": 2.5,
+     "on": true
+    },
+    {
+     "id": "refrescos-tonica",
+     "n": "Tónica",
+     "p": 2.2,
+     "on": true,
+     "nt": {
+      "es": "",
+      "en": "Tonic water",
+      "fr": "Tonic",
+      "de": "Tonic Water"
+     }
+    },
+    {
+     "id": "refrescos-clipper-de-fresa",
+     "n": "Clipper de fresa",
+     "p": 2.5,
+     "on": true,
+     "nt": {
+      "es": "",
+      "en": "Clipper strawberry",
+      "fr": "Clipper fraise",
+      "de": "Clipper Erdbeere"
+     }
+    },
+    {
+     "id": "refrescos-nestea-mango-y-pina",
+     "n": "Nestea mango y piña",
+     "p": 2.8,
+     "on": true,
+     "nt": {
+      "es": "",
+      "en": "Nestea mango & pineapple",
+      "fr": "Nestea mangue-ananas",
+      "de": "Nestea Mango-Ananas"
+     }
+    },
+    {
+     "id": "refrescos-nestea-maracuya",
+     "n": "Nestea maracuyá",
+     "p": 2.8,
+     "on": true,
+     "nt": {
+      "es": "",
+      "en": "Nestea passion fruit",
+      "fr": "Nestea fruit de la passion",
+      "de": "Nestea Maracuja"
+     }
+    },
+    {
+     "id": "refrescos-appletiser",
+     "n": "Appletiser",
+     "p": 3.0,
+     "on": true
+    },
+    {
+     "id": "refrescos-red-bull",
+     "n": "Red Bull",
+     "p": 3.0,
+     "on": true
+    },
+    {
+     "id": "refrescos-agua-sin-gas",
+     "n": "Agua sin gas",
+     "p": 2.0,
+     "on": true,
+     "nt": {
+      "es": "",
+      "en": "Still water",
+      "fr": "Eau plate",
+      "de": "Stilles Wasser"
+     }
+    },
+    {
+     "id": "refrescos-hawai",
+     "n": "Hawai",
+     "p": 3.0,
+     "on": true
+    },
+    {
+     "id": "refrescos-poms",
+     "n": "Poms",
+     "p": 3.0,
+     "on": true
+    },
+    {
+     "id": "refrescos-bio-frutas-tropical",
+     "n": "Bio Frutas tropical",
+     "p": 2.5,
+     "on": true
+    },
+    {
+     "id": "refrescos-bio-frutas-pacifico",
+     "n": "Bio Frutas pacífico",
+     "p": 2.5,
+     "on": true
+    }
+   ]
+  },
+  {
+   "id": "cervezas",
+   "n": {
+    "es": "Cervezas",
+    "en": "Beers",
+    "fr": "Bières",
+    "de": "Biere"
+   },
+   "items": [
+    {
+     "id": "cervezas-tropical",
+     "n": "Tropical",
+     "p": 2.2,
+     "on": true
+    },
+    {
+     "id": "cervezas-tropi-limon",
+     "n": "Tropi limón",
+     "p": 2.2,
+     "on": true
+    },
+    {
+     "id": "cervezas-estrella-galicia-1906",
+     "n": "Estrella Galicia 1906",
+     "p": 2.8,
+     "on": true
+    },
+    {
+     "id": "cervezas-estrella-galicia",
+     "n": "Estrella Galicia",
+     "p": 2.8,
+     "on": true
+    },
+    {
+     "id": "cervezas-heineken",
+     "n": "Heineken",
+     "p": 2.5,
+     "on": true
+    },
+    {
+     "id": "cervezas-dorada-especial",
+     "n": "Dorada Especial",
+     "p": 2.5,
+     "on": true
+    },
+    {
+     "id": "cervezas-corona",
+     "n": "Corona",
+     "p": 3.0,
+     "on": true
+    }
+   ]
+  }
+ ],
+ "rac": 1,
+ "cambios": [
+  "carta-2026-11-24",
+  "bebidas-2026-12-12",
+  "cafes-licores-2026-12-16",
+  "ajuste-bebidas-2026-12-16",
+  "quitar-sin-precio-2026-12-16"
+ ],
+ "grupos": []
+}

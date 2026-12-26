@@ -1,0 +1,17 @@
+# GitHub Pages: archivos de trabajo que no se publican en la web
+exclude:
+  - README.md
+  - DESIGN.md
+  - capturas/
+  - contenido/
+  - herramientas/
+  - brand/original/
+  - brand/propuestas/
+  - brand/branding.html
+  - brand/branding-escritorio.png
+  - brand/branding-movil.png
+  - assets/credits.json
+  - Gemfile
+  - Gemfile.lock
+  - node_modules/
+  - vendor/

@@ -1,0 +1,9 @@
+/* /carta: platos en lista, sin recuadro, sobre el fondo de la página */
+#pedir-app[data-ver="1"] .pd-grid{grid-template-columns:1fr 1fr!important;column-gap:44px!important;row-gap:0!important}
+@media (max-width:760px){#pedir-app[data-ver="1"] .pd-grid{grid-template-columns:1fr!important}}
+#pedir-app[data-ver="1"] .pd-it{background:transparent!important;border:0!important;border-bottom:1px solid var(--line)!important;border-radius:0!important;box-shadow:none!important;padding:15px 0!important;grid-template-columns:1fr!important}
+#pedir-app[data-ver="1"] .pd-it>img,#pedir-app[data-ver="1"] .pd-it>.pd-noimg{display:none!important}
+#pedir-app[data-ver="1"] .pd-b{grid-template-columns:1fr auto;column-gap:18px;row-gap:3px}
+#pedir-app[data-ver="1"] .pd-b>*{grid-column:1}
+#pedir-app[data-ver="1"] .pd-b>.pd-f{grid-column:2;grid-row:1/span 4;align-self:start;margin:0}
+#pedir-app[data-ver="1"] .pd-f b{white-space:nowrap}

@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /panel/
+Disallow: /leovelez/panel/
+Sitemap: https://yrystudio.github.io/leovelez/sitemap.xml
