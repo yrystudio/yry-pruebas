@@ -21,4 +21,6 @@
   --font-x1: "Lobster"; --font-x2: "Baloo 2"; --font-x3: "Nunito"; --font-x4: 'Lobster',Georgia,serif; --font-x5: 'Baloo 2',sans-serif; --font-x6: 'Nunito',sans-serif; --font-x7: 'Lobster',serif;
 
   --h1: 60px; --h2: 44px; --r: 18px; --rb: 999px;
+
+  --card-bg: #FFFFFF; --body: 'Nunito', system-ui, sans-serif;
 }

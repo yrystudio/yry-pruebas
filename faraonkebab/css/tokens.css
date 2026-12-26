@@ -21,4 +21,6 @@
   --font-x1: "Antonio"; --font-x2: "Figtree"; --font-x3: 'Antonio',sans-serif;
 
   --dls: 0.01em; --h1: 64px; --h2: 46px; --r: 8px; --rb: 999px; --card-border: 1px solid #EAD9B8;
+
+  --card-bg: #FFFFFF; --line-strong: #D9B97A; --body: 'Figtree', system-ui, sans-serif;
 }

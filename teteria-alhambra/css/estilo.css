@@ -453,3 +453,39 @@ body.pd-lock{overflow:hidden}
 .pd-q { border: 1.5px solid var(--color-ink); background: transparent; }
 .pd-q button { background: transparent; color: var(--color-ink); height: 36px; }
 @media (prefers-reduced-motion: reduce) { .pd-add { transition: none; } }
+
+/* pedido: pasos, opciones y formulario sin cajas gruesas ni brillos */
+.pd-ph { font-size: var(--text-sm); font-weight: 600; color: var(--color-ink-2); }
+.pd-prog i { height: 2px; border-radius: 0; }
+.pd-how { gap: 0; }
+.pd-how h4 { font-size: var(--text-2xl); margin-bottom: var(--space-2xs); }
+.pd-how > p { margin: 0 0 var(--space-sm); font-weight: 400; font-size: var(--text-sm); color: var(--color-ink-2); }
+.pd-how .pd-op { position: relative; display: grid; grid-template-columns: 22px minmax(0, 1fr); gap: var(--space-sm); align-items: start; width: 100%; padding: var(--space-md) 0; background: transparent; border: 0; border-bottom: 1px solid var(--color-rule); border-radius: 0; box-shadow: none; color: var(--color-ink); text-align: left; cursor: pointer; }
+.pd-how .pd-op:first-of-type { border-top: 1px solid var(--color-rule); }
+.pd-how .pd-op::before { content: ""; width: 20px; height: 20px; margin-top: var(--space-3xs); border: 1.5px solid var(--color-ink-2); border-radius: 50%; box-sizing: border-box; }
+.pd-how .pd-op.sel { background: transparent; box-shadow: none; border-color: var(--color-rule); }
+.pd-how .pd-op.sel::before { border: 6px solid var(--color-accent); }
+.pd-how .pd-op:hover b { text-decoration: underline; text-underline-offset: 0.2em; }
+.pd-how .pd-op:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+.pd-how .pd-op b { font-size: var(--text-lg); font-weight: 700; }
+.pd-how .pd-op small { margin-top: var(--space-3xs); font-weight: 400; font-size: var(--text-sm); color: var(--color-ink-2); }
+.pd-how .pd-op .e { display: none; }
+.pd-tipo label { padding: var(--space-sm) 0; border: 0; border-bottom: 1px solid var(--color-rule); border-radius: 0; background: transparent; font-weight: 600; }
+.pd-tipo label:has(input:checked) { background: transparent; border-color: var(--color-rule); }
+.pd-back { border: 1px solid var(--color-ink); border-radius: var(--radius-pill); font-weight: 600; }
+.pd-cbox { background: transparent; border: 0; border-top: 1px solid var(--color-rule); border-radius: 0; padding: var(--space-sm) 0; }
+.pd-cbox h4 { font-size: var(--text-sm); font-weight: 700; color: var(--color-ink); }
+.pd-closed, .pd-aviso, .pd-geo-req { border-radius: var(--space-xs); border-width: 1px; border-style: solid; font-weight: 600; }
+.pd-ls { gap: 0; }
+.pd-ls li { background: transparent; border: 0; border-bottom: 1px solid var(--color-rule); border-radius: 0; padding: var(--space-sm) 0; }
+.pd-ln { font-weight: 600; }
+.pd-form label { font-weight: 600; }
+.pd-form input, .pd-form select, .pd-form textarea { border-width: 1px; border-radius: var(--space-xs); font-weight: 400; }
+.pd-form input:focus-visible, .pd-form select:focus-visible, .pd-form textarea:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 1px; }
+.pd-pay { font-weight: 400; }
+.pd-gps { border-width: 1px; font-weight: 600; }
+.pd-nb { border-style: solid; border-width: 1px; }
+.pd-bar { border-radius: var(--radius-pill); box-shadow: 0 6px 20px color-mix(in srgb, var(--color-ink) 22%, transparent); }
+.pd-dr h3 { font-weight: 700; }
+.btn, .btn-a, .pd-pn, .pd-add, .top-cta { box-shadow: none; }
+.btn:active, .pd-pn:active { transform: translateY(1px); }

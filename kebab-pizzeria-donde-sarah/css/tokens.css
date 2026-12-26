@@ -21,4 +21,6 @@
   --font-x1: 'Bebas Neue',sans-serif;
 
   --h1: 76px; --h2: 52px; --r: 16px; --rb: 999px;
+
+  --card-bg: #FFFFFF; --body: 'Nunito Sans', system-ui, sans-serif;
 }
