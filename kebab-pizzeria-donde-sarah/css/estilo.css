@@ -496,3 +496,18 @@ section[id]{scroll-margin-top:76px}
 .pd-bar, .pd-bar:hover, .pd-bar:focus, .pd-bar:active { transform: translateX(-50%); transition: none; }
 .pd-bar:active { filter: brightness(0.94); }
 .pd-bar span, .pd-bar b { white-space: nowrap; }
+
+/* carta: filas bien separadas para no confundir un producto con otro */
+.pd-grid { grid-template-columns: repeat(auto-fill, minmax(min(100%, 420px), 1fr)); column-gap: var(--space-2xl); border-top: 1px solid color-mix(in srgb, var(--color-ink) 22%, transparent); }
+.pd-it { border-bottom: 1px solid color-mix(in srgb, var(--color-ink) 22%, transparent); padding: var(--space-lg) 0; grid-template-columns: 96px minmax(0, 1fr); }
+.pd-it img { width: 96px; height: 96px; border-radius: var(--space-sm); outline: 1px solid color-mix(in srgb, var(--color-ink) 10%, transparent); outline-offset: -1px; }
+.pd-it.off { opacity: 1; }
+.pd-it.off img { filter: grayscale(1); opacity: .6; }
+.pd-it.off h4, .pd-it.off p, .pd-it.off .pd-f b { color: var(--color-ink-2); }
+
+/* fotos: sin etiqueta en píldora, el texto va debajo de cada foto */
+.gls { gap: var(--space-lg) var(--space-md); }
+.gl { position: static; display: flex; flex-direction: column; gap: var(--space-xs); background: none; border: 0; box-shadow: none; overflow: visible; }
+.gl img { aspect-ratio: 4 / 3; height: auto; border-radius: var(--space-sm); }
+.gl figcaption { position: static; padding: 0; background: none; border-radius: 0; color: var(--color-ink); font-size: var(--text-sm); font-weight: 600; }
+.gl { aspect-ratio: auto; border-radius: 0; }
