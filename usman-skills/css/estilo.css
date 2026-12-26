@@ -1,9 +1,9 @@
 @import url("./base.css?v=1");
 /* Tema propio «Pared de azulejos» (theme-factory, tema a medida): el azulejo blanco y la junta gris de la pared de un kebab, el rojo y el amarillo del logo de Usman, y el carbón del asador.
- * Diseño (frontend-design): lo memorable es el pincho, la carta ensartada en el asador del logo; todo lo demás, sobrio. Alineación: texto a la izquierda, el pincho centrado. */
+ * Diseño (frontend-design): lo memorable es la pared de azulejos que cambia de color con el local; la carta va en lista limpia como la de Eclipse. */
 :root {
   --azulejo: #f3f6f3; --junta: #dde2dd; --rojo: #9b1b1e; --rojo-2: #7d1517; --amarillo: #f4c21b; --carbon: #1e1b1a; --carbon-2: #4b4542; --lechuga: #2f7a33; --blanco: #fbfcfb;
-  --local: var(--rojo); --local-ink: var(--blanco);
+  --local: var(--rojo); --local-ink: var(--blanco); --linea: #ebc9c9; --azulejo-t: #faf3f3;
   --f-cartel: "Gillius ADF No2 Cond", "Arial Narrow", sans-serif; --f-texto: "Albert Sans", system-ui, sans-serif;
   --container: 1180px; --gutter: clamp(16px, 4vw, 48px);
   --s1: 4px; --s2: 8px; --s3: 12px; --s4: 16px; --s5: 24px; --s6: 40px; --s7: 64px; --s8: 96px;
@@ -12,12 +12,12 @@
   --color-paper: var(--azulejo); --color-ink: var(--carbon); --color-muted: var(--carbon-2); --color-accent: var(--rojo); --color-focus: var(--rojo);
   --font-body: var(--f-texto); --font-display: var(--f-cartel); --text-md: 1.0625rem; --space-3xl: 96px;
 }
-[data-local="1"] { --local: var(--carbon); --local-ink: var(--blanco); }
-[data-local="2"] { --local: var(--amarillo); --local-ink: var(--carbon); }
+[data-local="1"] { --local: var(--carbon); --local-ink: var(--blanco); --linea: #cfcac7; --azulejo-t: #f2f1f0; }
+[data-local="2"] { --local: var(--amarillo); --local-ink: var(--carbon); --linea: #f1dc8d; --azulejo-t: #fdf8e6; }
 @font-face { font-family: "Gillius ADF No2 Cond"; src: url("../fuentes/gillius-cond.woff") format("woff"); font-weight: 700; font-display: swap; }
 @font-face { font-family: "Albert Sans"; src: url("../fuentes/albertsans.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
 
-body { background-color: var(--azulejo); background-image: linear-gradient(var(--junta) 1px, transparent 1px), linear-gradient(90deg, var(--junta) 1px, transparent 1px); background-size: 56px 56px; color: var(--carbon); }
+body { background-color: var(--azulejo-t); background-image: linear-gradient(var(--linea) 1px, transparent 1px), linear-gradient(90deg, var(--linea) 1px, transparent 1px); background-size: 56px 56px; color: var(--carbon); transition: background-color 0.4s; }
 .wrap { width: 100%; max-width: var(--container); margin-inline: auto; padding-inline: var(--gutter); }
 .salta { position: absolute; left: var(--s4); top: -100px; z-index: 50; background: var(--carbon); color: var(--blanco); padding: var(--s2) var(--s4); border-radius: var(--r-btn); }
 .salta:focus-visible { top: var(--s4); }
@@ -60,31 +60,31 @@ h2 { font-family: var(--f-cartel); font-weight: 700; font-size: clamp(2.75rem, 5
 .hero-f { margin: 0; padding: var(--s3); background: var(--blanco); border: 2px solid var(--junta); border-radius: var(--r-card); }
 .hero-f img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 10px; }
 
-/* el pincho */
-.carta { padding-block: var(--s7); background: var(--blanco); border-block: 2px solid var(--junta); }
-.carta-h { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: var(--s3) var(--s6); margin-bottom: var(--s6); }
+/* carta en lista, como Eclipse */
+.carta { padding-block: var(--s7); background: var(--blanco); border-block: 2px solid var(--linea); transition: border-color 0.4s; }
+.carta-h { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: var(--s3) var(--s6); margin-bottom: var(--s5); }
 .carta-h p { font-size: 1.125rem; color: var(--carbon-2); max-width: 44ch; }
-.pincho { position: relative; }
-.pincho::before { content: ""; position: absolute; left: 50%; top: 120px; bottom: 0; width: 6px; translate: -50% 0; border-radius: 3px; background: var(--carbon-2); }
-.cono { width: 120px; margin: 0 auto; }
-.cono svg { width: 100%; height: auto; display: block; overflow: visible; }
-.c-palo { stroke: var(--carbon-2); stroke-width: 6; stroke-linecap: round; }
-.c-cono { fill: var(--amarillo); }
-.c-rayas path { stroke: var(--blanco); stroke-width: 5; stroke-linecap: round; opacity: 0.85; }
-.rodajas { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--s4); position: relative; }
-.rodaja { position: relative; width: calc(50% - 44px); display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: var(--s4); align-items: center; padding: var(--s4) var(--s5); border-radius: var(--r-card); background: var(--azulejo); border: 2px solid var(--junta); }
-.rodaja.izq { justify-self: start; }
-.rodaja.der { justify-self: end; }
-.rodaja::after { content: ""; position: absolute; top: 50%; width: 44px; height: 6px; translate: 0 -50%; background: var(--carbon-2); }
-.rodaja.izq::after { right: -46px; border-radius: 0 3px 3px 0; }
-.rodaja.der::after { left: -46px; border-radius: 3px 0 0 3px; }
-.r-num { display: grid; place-items: center; width: 56px; height: 56px; border-radius: 50%; background: var(--rojo); color: var(--blanco); font-family: var(--f-cartel); font-size: 1.75rem; font-variant-numeric: tabular-nums; }
-.r-txt h3 { font-size: 1.125rem; font-weight: 800; line-height: 1.2; }
-.r-txt p { font-size: 0.875rem; color: var(--carbon-2); margin-top: 2px; }
-.r-pr { font-family: var(--f-cartel); font-size: 2rem; line-height: 1; white-space: nowrap; font-variant-numeric: tabular-nums; }
-.r-prs { display: flex; gap: var(--s3); }
-.r-prs span { display: grid; text-align: right; }
-.r-prs small { font-family: var(--f-texto); font-size: 0.75rem; color: var(--carbon-2); }
+.tabs { position: sticky; top: 68px; z-index: 20; background: var(--blanco); padding-block: var(--s3); margin-bottom: var(--s5); }
+.ctabs { display: flex; gap: var(--s2); overflow-x: auto; scrollbar-width: none; }
+.ctabs::-webkit-scrollbar { display: none; }
+.ct { flex: none; padding: 9px 16px; border-radius: var(--r-btn); border: 1px solid var(--junta); background: transparent; color: var(--carbon-2); font-size: 0.875rem; white-space: nowrap; cursor: pointer; }
+.ct[aria-pressed="true"] { background: var(--carbon); border-color: var(--carbon); color: var(--blanco); }
+.ct:hover:not([aria-pressed="true"]) { border-color: var(--carbon); color: var(--carbon); }
+.cat { margin: 0 0 var(--s6); }
+.cat-h { display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--s3); margin-bottom: var(--s1); }
+.cat-h h3 { font-family: var(--f-cartel); font-weight: 700; font-size: 2rem; line-height: 1.1; }
+.cat-s { font-size: 0.8125rem; color: var(--carbon-2); }
+.its { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 0 var(--s6); }
+.it { display: flex; justify-content: space-between; align-items: flex-start; gap: var(--s4); padding: var(--s4) 0; border-bottom: 1px solid var(--junta); }
+.it .num { flex: none; display: grid; place-items: center; width: 30px; height: 30px; margin-top: -2px; border-radius: 50%; background: var(--rojo); color: var(--blanco); font-family: var(--f-cartel); font-size: 1rem; font-variant-numeric: tabular-nums; }
+.it-t { flex: 1; min-width: 0; }
+.it-t b { font-weight: 700; font-size: 1rem; }
+.it-t p { margin-top: 3px; color: var(--carbon-2); font-size: 0.875rem; line-height: 1.5; }
+.pr, .prs { font-family: var(--f-cartel); font-size: 1.375rem; line-height: 1.2; white-space: nowrap; text-align: right; color: var(--rojo); font-variant-numeric: tabular-nums; }
+.prs { display: flex; gap: var(--s3); }
+.pv { display: grid; text-align: right; }
+.pv small { font-family: var(--f-texto); font-size: 0.75rem; color: var(--carbon-2); }
+.cat-nota { margin-top: var(--s3); color: var(--carbon-2); font-size: 0.875rem; }
 .carta-nota { margin-top: var(--s6); color: var(--carbon-2); max-width: 70ch; }
 
 /* fotos */
@@ -118,17 +118,13 @@ h2 { font-family: var(--f-cartel); font-weight: 700; font-size: clamp(2.75rem, 5
   .hero-in { grid-template-columns: minmax(0, 1fr); }
   .hero-f { max-width: 460px; }
   .locs { grid-template-columns: minmax(0, 1fr); }
+  .its { grid-template-columns: minmax(0, 1fr); }
 }
 @media (max-width: 40rem) {
   .nav { display: none; }
   .langs { margin-left: auto; }
   .tickets { grid-template-columns: minmax(0, 1fr); }
   .logo-h { padding: var(--s5) var(--s4) var(--s4); }
-  .pincho::before { left: 18px; }
-  .cono { margin: 0; width: 42px; }
-  .rodaja, .rodaja.der, .rodaja.izq { width: auto; margin-left: 44px; justify-self: stretch; grid-template-columns: auto minmax(0, 1fr); padding: var(--s3) var(--s4); }
-  .rodaja.izq::after, .rodaja.der::after { left: -28px; right: auto; width: 26px; border-radius: 3px 0 0 3px; }
-  .r-num { width: 44px; height: 44px; font-size: 1.375rem; }
-  .r-pr { grid-column: 2; font-size: 1.625rem; }
+  .tabs { top: 68px; }
 }
 @media (prefers-reduced-motion: reduce) { .btn, .tickets button, .top, .resenas { transition: none; } }

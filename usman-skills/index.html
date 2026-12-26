@@ -10,7 +10,7 @@
 <meta name="theme-color" content="#9b1b1e">
 <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
 <link rel="preload" href="fuentes/gillius-cond.woff" as="font" type="font/woff" crossorigin>
-<link rel="stylesheet" href="css/estilo.css?v=1">
+<link rel="stylesheet" href="css/estilo.css?v=2">
 </head>
 <body>
 <a class="salta" href="#carta" data-i="saltar">Ir a la carta</a>
@@ -37,11 +37,9 @@
 </div></section>
 
 <section class="carta" id="carta"><div class="wrap">
-<div class="carta-h"><h2 data-i="carta">Carta</h2><p data-tr='{"es":"Todo en el pincho, del 1 al 12. Pide por el número.","en":"Everything on the skewer, 1 to 12. Order by number.","fr":"Tout sur la broche, du 1 au 12. Commandez par numéro.","de":"Alles am Spieß, von 1 bis 12. Bestellen Sie nach Nummer."}'>Todo en el pincho, del 1 al 12. Pide por el número.</p></div>
-<div class="pincho" id="pincho">
-<div class="cono" aria-hidden="true"><svg viewBox="0 0 120 150"><path class="c-palo" d="M60 0v150"/><path class="c-cono" d="M22 26h76l-14 98H36z"/><defs><clipPath id="cc"><path d="M22 26h76l-14 98H36z"/></clipPath></defs><g clip-path="url(#cc)"><g class="c-rayas"><path d="M10 6h100"/><path d="M10 26h100"/><path d="M10 46h100"/><path d="M10 66h100"/><path d="M10 86h100"/><path d="M10 106h100"/><path d="M10 126h100"/><path d="M10 146h100"/></g></g></svg></div>
-<ol class="rodajas" id="rodajas"></ol>
-</div>
+<div class="carta-h"><h2 data-i="carta">Carta</h2><p data-tr='{"es":"Del 1 al 12. Pide por el número, como en el mostrador.","en":"From 1 to 12. Order by number, just like at the counter.","fr":"Du 1 au 12. Commandez par numéro, comme au comptoir.","de":"Von 1 bis 12. Bestellen Sie nach Nummer, wie an der Theke."}'>Del 1 al 12. Pide por el número, como en el mostrador.</p></div>
+<div class="tabs"><div class="ctabs" id="ctabs" role="group" aria-label="Apartados"></div></div>
+<div class="menu" id="menu" aria-live="polite"></div>
 <p class="carta-nota" data-tr='{"es":"Solo carne +1 €, XXL +1,50 €, queso +0,50 €, sin lechuga +1 €. Toda nuestra carne es halal.","en":"Meat only +€1, XXL +€1.50, cheese +€0.50, no lettuce +€1. All our meat is halal.","fr":"Viande seule +1 €, XXL +1,50 €, fromage +0,50 €, sans salade +1 €. Toute notre viande est halal.","de":"Nur Fleisch +1 €, XXL +1,50 €, Käse +0,50 €, ohne Salat +1 €. Unser ganzes Fleisch ist halal."}'>Solo carne +1 €, XXL +1,50 €, queso +0,50 €, sin lechuga +1 €. Toda nuestra carne es halal.</p>
 </div></section>
 
@@ -69,6 +67,5 @@
 </div></footer>
 <script src="js/datos.js"></script>
 <script src="js/app.js"></script>
-<script src="js/asador.js"></script>
 </body>
 </html>
