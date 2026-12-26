@@ -494,3 +494,11 @@ section[id]{scroll-margin-top:76px}
 .pd-bar, .pd-bar:hover, .pd-bar:focus, .pd-bar:active { transform: translateX(-50%); transition: none; }
 .pd-bar:active { filter: brightness(0.94); }
 .pd-bar span, .pd-bar b { white-space: nowrap; }
+
+/* portada: fotos sin giro ni marco grueso; «las originales» debajo, más a la izquierda */
+.rb-med { grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: var(--space-md); align-items: end; }
+.rb-med img { border: 0; border-radius: var(--space-md); box-shadow: 0 10px 30px color-mix(in srgb, var(--color-ink) 16%, transparent); }
+.rb-med img:nth-child(1) { transform: none; aspect-ratio: 4 / 5; }
+.rb-med img:nth-child(2) { transform: none; aspect-ratio: 3 / 4; margin-bottom: var(--space-2xl); }
+.rb-orig { grid-column: 2; justify-self: start; position: relative; z-index: 2; margin-top: .55em; margin-left: .2em; line-height: 1; }
+h1 { hyphens: manual; }
