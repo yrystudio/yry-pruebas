@@ -1,0 +1,24 @@
+:root {
+  --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
+  --text-xs: 0.8125rem; --text-sm: 0.875rem; --text-md: 1rem; --text-lg: 1.25rem; --text-xl: 1.5625rem; --text-2xl: 1.953rem; --text-3xl: 2.441rem;
+  --text-display-s: clamp(2.25rem, 4vw + 0.5rem, 3.75rem); --text-display: clamp(2.75rem, 5vw + 1rem, 5.25rem);
+  --text-section: clamp(2rem, 2.5vw + 1rem, 3.5rem); --text-title: clamp(1.25rem, 0.75vw + 0.875rem, 1.625rem); --text-lead: clamp(1.125rem, 0.35vw + 1rem, 1.375rem);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --ease-in: cubic-bezier(0.7, 0, 0.84, 0); --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-micro: 120ms; --dur-short: 220ms; --dur-long: 420ms;
+  --color-error: oklch(52% 0.19 27); --color-success: oklch(50% 0.12 150);
+  --container: 1160px; --gutter: 40px; --gap-columns: 32px; --section-gap-s: 120px; --section-gap: 144px; --section-gap-l: 176px;
+  --z-base: 1; --z-raised: 10; --z-dropdown: 100; --z-sticky: 200; --z-sticky-nav: 300; --z-modal: 400; --z-toast: 500; --z-tooltip: 600;
+  --color-paper: #FBF4EA; --color-paper-2: #F3E4D0; --color-paper-3: oklch(99.2% 0.004 80);
+  --color-ink: #2A1A14; --color-ink-2: #5E4436; --color-muted: #5E4436;
+  --color-rule: #E8D5BE; --color-dark: #2A1714; --color-on-dark: #FFF3E6; --color-on-dark-muted: #E9CFC0; --color-accent-strong: #8E1C23; --color-accent-text: #8E1C23; --color-field: #B3262E;
+  --color-accent: #B3262E; --color-accent-ink: oklch(99.2% 0.004 80); --color-focus: #B3262E;
+  --font-display: 'Bebas Neue', 'Arial Narrow', Impact, sans-serif; --font-body: 'Nunito Sans', system-ui, sans-serif; --font-outlier: var(--font-body); --display-weight: 400;
+  --radius-card: 16px; --radius-pill: 999px; --rule-hair: 1px; --shadow-card: none;
+  --tracking-display: -0.02em;
+
+  --color-s1: rgba(0,0,0,.15); --color-s2: rgba(0,0,0,.72); --color-s3: rgba(255,255,255,.85); --color-s4: rgba(255,255,255,.2); --color-s5: rgba(255,255,255,.12); --color-s6: rgba(255,255,255,.14); --color-s7: rgba(255,255,255,.03); --color-s8: #e3a008; --color-s9: rgba(255,255,255,.06); --color-s10: #bbb; --color-s11: #b42318; --color-s12: rgba(0,0,0,.25); --color-s13: rgba(0,0,0,.12); --color-s14: rgba(255,255,255,.1); --color-s15: rgba(0,0,0,.28); --color-s16: rgba(0,0,0,.5); --color-s17: #f6e3cc; --color-s18: rgba(246,227,204,0); --color-s19: rgba(42,26,20,.16); --color-s20: #ead9c6; --color-s21: oklch(99.2% 0.004 80); --color-s22: rgba(20,10,8,.78); --color-s23: rgba(20,10,8,0); --color-s24: #fbe3e1; --color-s25: #8e1c23; --color-s26: #b3262e; --color-s27: #f3e4d0; --color-s28: #2a1a14; --color-s29: #e07a80; --color-s30: #9e2229; --color-s31: rgba(0,0,0,.3); --color-s32: rgba(20,14,8,.55); --color-s33: #fffdf8; --color-s34: #fbebea; --color-s35: #1f8a3b; --color-s36: rgba(0,0,0,.08); --color-s37: #ebdcc8; --color-s38: rgba(255,253,248,0); --color-s39: #2a1714; --color-s40: #f2c14e; --color-s41: #fffbf4; --color-s42: #fbbc04; --color-s43: #fbf4ea;
+
+  --font-x1: 'Bebas Neue',sans-serif;
+
+  --h1: 76px; --h2: 52px; --r: 16px; --rb: 999px;
+}

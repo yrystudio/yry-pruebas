@@ -67,7 +67,7 @@ function valorEs(el){if(el.tagName==='SELECT'){var o=el.options[el.selectedIndex
     var o=q('opcion'),precio=o&&o.options[o.selectedIndex]?parseFloat(o.options[o.selectedIndex].dataset.precio):NaN,lines=[];
     if(mode==='estancia'||mode==='vehiculo'){var a=q('desde'),b=q('hasta');if(a.value){b.min=a.value;}
       if(a.value&&b.value){var n=dias(a.value,b.value);if(mode==='vehiculo')n=Math.max(1,n);if(n>0){var u=mode==='estancia'?(n===1?S('night'):S('nights')):(n===1?S('day'):S('days'));lines.push('<div>'+n+' '+u+'</div>');if(!isNaN(precio))lines.push('<div class="tot"><span>'+S('est')+'</span><b>'+eur(precio*n)+'</b></div>');f.dataset.total=isNaN(precio)?'':eur(precio*n);f.dataset.cant=n+' '+u;}}}
-    else if(mode==='actividad'&&!isNaN(precio)){var p=parseInt((q('personas')||{}).value,10)||1;lines.push('<div class="tot"><span>'+S('est')+' · '+p+' '+(p===1?S('person'):S('people'))+'</span><b>'+eur(precio*p)+'</b></div>');f.dataset.total=eur(precio*p);}
+    else if(mode==='actividad'&&!isNaN(precio)){var p=parseInt((q('personas')||{}).value,10)||1;lines.push('<div class="tot"><span>'+S('est')+', '+p+' '+(p===1?S('person'):S('people'))+'</span><b>'+eur(precio*p)+'</b></div>');f.dataset.total=eur(precio*p);}
     else if(mode==='cita'&&precio>0){lines.push('<div class="tot"><span>'+S('est')+'</span><b>'+eur(precio)+'</b></div>');f.dataset.total=eur(precio);}
     sum.innerHTML=lines.join('');sum.hidden=!lines.length;
   }
@@ -447,7 +447,7 @@ GEO.gps = function () {
     box.innerHTML = (closedMsg ? '<p class="pd-closed">' + closedMsg + '</p>' : '') + (TIENDA.aviso ? '<p class="pd-aviso">' + esc(TIENDA.aviso) + '</p>' : '') +
       '<div class="pd-tools"><div class="chips">' + chips + '</div><input class="cat-search" type="search" value="' + esc(q) + '" placeholder="' + t.search + '" aria-label="' + t.search + '"></div>' +
       '<div class="pd-menu">' + body + '</div>' +
-      (tt.n ? '<button type="button" class="pd-bar" data-open="1"><span>' + tt.n + ' ' + t.items + '</span><b>' + t.go + ' · ' + eur2(tt.sub - tt.d) + '</b></button>' : '') +
+      (tt.n ? '<button type="button" class="pd-bar" data-open="1"><span>' + tt.n + ' ' + t.items + '</span><b>' + t.go + ', ' + eur2(tt.sub - tt.d) + '</b></button>' : '') +
       '<div class="pd-dr" ' + (view === 'cart' || view === 'confirm' ? '' : 'hidden') + ' role="dialog" aria-modal="true" aria-label="' + t.cart + '"><div class="pd-dr-in">' + (view === 'confirm' && PEND ? renderConfirm() : renderCart()) + '</div></div>' +
       (NOTA ? '<div class="pd-dr pd-opt pd-notad" role="dialog" aria-modal="true" aria-label="' + t.notaT + '"><div class="pd-dr-in">' + renderNota() + '</div></div>' : '') +
       (OPT ? '<div class="pd-dr pd-opt" role="dialog" aria-modal="true" aria-label="' + t.optT + '"><div class="pd-dr-in">' + renderOpt() + '</div></div>' : '');
@@ -463,7 +463,7 @@ GEO.gps = function () {
         var uno = g.max === 1, sel = OPT.sel[g.id] || [];
         return '<fieldset class="pd-og"><legend>' + esc(tx(g.n)) + (g.min > 0 ? ' <em>' + t.reqd + '</em>' : (g.max > 1 ? ' <small>' + fmt(t.upto, { n: g.max }) + '</small>' : '')) + '</legend>' +
           g.ops.map(function (o) { return '<label><input type="' + (uno ? 'radio' : 'checkbox') + '" name="og-' + esc(g.id) + '" data-g="' + esc(g.id) + '" value="' + esc(o.id) + '"' + (sel.indexOf(o.id) >= 0 ? ' checked' : '') + '><span>' + esc(tx(o.n)) + '</span>' + (o.p ? '<b>+' + eur2(o.p) + '</b>' : '') + '</label>'; }).join('') + '</fieldset>';
-      }).join('') + '<p class="pd-err" role="alert" hidden></p><button type="button" class="btn btn-a pd-send" data-oadd="1">' + t.addO + ' · <span class="pd-op">' + eur2(optPrecio()) + '</span></button>';
+      }).join('') + '<p class="pd-err" role="alert" hidden></p><button type="button" class="btn btn-a pd-send" data-oadd="1">' + t.addO + ', <span class="pd-op">' + eur2(optPrecio()) + '</span></button>';
   }
   function abrirOpt(id) {
     var it = findItem(id); if (!it) return; OPT = { id: id, sel: {} };
@@ -617,7 +617,7 @@ GEO.gps = function () {
     }
     if (tipo === 'domicilio') {
       /* Dirección escrita a mano: se busca en el mapa para comprobar la zona; si no se encuentra, el pedido sale igual con la dirección escrita */
-      if (!POS) { var bs = fm.querySelector('.pd-send'); bs.disabled = true; bs.textContent = t.geoWait; GEO.buscar((fm.dir.value || '').trim()).catch(function () { return null; }).then(function (g) { POS = g || { manual: true }; bs.disabled = false; bs.textContent = t.send + ' · ' + eur2(tt.real); send(fm); }); return; }
+      if (!POS) { var bs = fm.querySelector('.pd-send'); bs.disabled = true; bs.textContent = t.geoWait; GEO.buscar((fm.dir.value || '').trim()).catch(function () { return null; }).then(function (g) { POS = g || { manual: true }; bs.disabled = false; bs.textContent = t.send + ', ' + eur2(tt.real); send(fm); }); return; }
       var z = POS.manual ? 'ok' : GEO.zona(POS, TIENDA); if (z !== 'ok') { GEOMSG = z === 'lejos' ? fmt(t.geoFar, { k: POS.km, r: TIENDA.radioKm }) : t.geoCone; err.textContent = GEOMSG; err.hidden = false; return; }
     }
     if (tipo === 'domicilio' && POS && POS.lat != null) { d.lat = POS.lat; d.lng = POS.lng; d.km = POS.km; d.cono = GEO.cono(POS.lat, POS.lng); }
@@ -693,7 +693,7 @@ GEO.gps = function () {
     [].forEach.call(document.querySelectorAll('[data-tienda="envio"]'), function (el) {
       el.style.display = dom ? '' : 'none'; if (!dom) return;
       if (el.tagName === 'LI') { el.querySelector('.tt').textContent = env ? f(T.envB, o) : T.envG; return; }
-      var p = el.querySelector('p'); if (p) p.textContent = (env ? f(T.envC, o) : T.envCG) + (min ? ' · ' + f(T.min, o) : '') + '.';
+      var p = el.querySelector('p'); if (p) p.textContent = (env ? f(T.envC, o) : T.envCG) + (min ? ', ' + f(T.min, o) : '') + '.';
     });
     var od = { p: pctS(dp), m: eurS(dm) };
     [].forEach.call(document.querySelectorAll('[data-tienda="desc"]'), function (el) {

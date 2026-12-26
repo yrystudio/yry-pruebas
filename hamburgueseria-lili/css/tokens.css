@@ -1,0 +1,24 @@
+:root {
+  --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
+  --text-xs: 0.8125rem; --text-sm: 0.875rem; --text-md: 1rem; --text-lg: 1.25rem; --text-xl: 1.5625rem; --text-2xl: 1.953rem; --text-3xl: 2.441rem;
+  --text-display-s: clamp(2.25rem, 4vw + 0.5rem, 3.75rem); --text-display: clamp(2.75rem, 5vw + 1rem, 5.25rem);
+  --text-section: clamp(2rem, 2.5vw + 1rem, 3.5rem); --text-title: clamp(1.25rem, 0.75vw + 0.875rem, 1.625rem); --text-lead: clamp(1.125rem, 0.35vw + 1rem, 1.375rem);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --ease-in: cubic-bezier(0.7, 0, 0.84, 0); --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-micro: 120ms; --dur-short: 220ms; --dur-long: 420ms;
+  --color-error: oklch(52% 0.19 27); --color-success: oklch(50% 0.12 150);
+  --container: 1160px; --gutter: 40px; --gap-columns: 32px; --section-gap-s: 120px; --section-gap: 144px; --section-gap-l: 176px;
+  --z-base: 1; --z-raised: 10; --z-dropdown: 100; --z-sticky: 200; --z-sticky-nav: 300; --z-modal: 400; --z-toast: 500; --z-tooltip: 600;
+  --color-paper: #FFF8EF; --color-paper-2: #FFF1DD; --color-paper-3: oklch(99.2% 0.004 80);
+  --color-ink: #1F1A17; --color-ink-2: #6A5A50; --color-muted: #6A5A50;
+  --color-rule: #EBD9C2; --color-dark: #1F1A17; --color-on-dark: #FFFBF5; --color-on-dark-muted: #D9C2A5; --color-accent-strong: #9E1820; --color-accent-text: #E63946; --color-field: #C8202A;
+  --color-accent: #C8202A; --color-accent-ink: oklch(99.2% 0.004 80); --color-focus: #C8202A;
+  --font-display: 'Baloo 2', system-ui, sans-serif; --font-body: 'Nunito', system-ui, sans-serif; --font-outlier: var(--font-body); --display-weight: 800;
+  --radius-card: 18px; --radius-pill: 999px; --rule-hair: 1px; --shadow-card: none;
+  --tracking-display: -0.02em;
+
+  --color-l1: #c8202a; --color-l2: rgba(255,255,255,0); --color-l3: oklch(99.2% 0.004 80); --color-l4: rgba(0,0,0,.15); --color-l5: rgba(0,0,0,.72); --color-l6: rgba(255,255,255,.85); --color-l7: rgba(255,255,255,.2); --color-l8: rgba(255,255,255,.12); --color-l9: rgba(255,255,255,.14); --color-l10: rgba(255,255,255,.03); --color-l11: #e3a008; --color-l12: rgba(255,255,255,.06); --color-l13: #bbb; --color-l14: #b42318; --color-l15: rgba(0,0,0,.25); --color-l16: rgba(0,0,0,.12); --color-l17: rgba(255,255,255,.1); --color-l18: rgba(0,0,0,.28); --color-l19: rgba(0,0,0,.5); --color-l20: rgba(255,248,239,.96); --color-l21: #1f1a17; --color-l22: #f2b31a; --color-l23: #7a1219; --color-l24: #9e1820; --color-l25: #fff8ef; --color-l26: #ffe9e0; --color-l27: #a9780a; --color-l28: #ffc633; --color-l29: #fff1dd; --color-l30: #fde7e7; --color-l31: #1c1712; --color-l32: #ffd97a; --color-l33: rgba(0,0,0,.3); --color-l34: rgba(20,14,8,.55); --color-l35: #fff0ee;
+
+  --font-x1: "Lobster"; --font-x2: "Baloo 2"; --font-x3: "Nunito"; --font-x4: 'Lobster',Georgia,serif; --font-x5: 'Baloo 2',sans-serif; --font-x6: 'Nunito',sans-serif; --font-x7: 'Lobster',serif;
+
+  --h1: 60px; --h2: 44px; --r: 18px; --rb: 999px;
+}
