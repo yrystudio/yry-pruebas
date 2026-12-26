@@ -65,7 +65,7 @@ function elegir(boton, guardar = true) {
 
 function actualizarReserva(sabor) {
   const numero = LOCAL.whatsapp.replace(/\D/g, "");
-  if (!numero) return;
+  if (!numero || !reservaBoton) return;
   const texto = `Hola, quiero reservar en Shisha Sultán${sabor ? ` con una shisha ${sabor}` : ""}. Somos … personas, el día … a las …`;
   reservaBoton.href = `https://wa.me/${numero}?text=${encodeURIComponent(texto)}`;
   reservaBoton.hidden = false;
@@ -80,7 +80,7 @@ let guardado = null;
 try { guardado = localStorage.getItem(CLAVE); } catch (e) { guardado = null; }
 const inicial = botones.find((b) => b.dataset.sabor === guardado) || botones.find((b) => b.dataset.sabor === "Love 66") || botones[0];
 if (inicial) elegir(inicial, false);
-if (!guardado) reservaSabor.textContent = "elige tu sabor";
+if (!guardado && reservaSabor) reservaSabor.textContent = "elige tu sabor";
 actualizarReserva(guardado || "");
 
 /* ----- pestañas de la carta ----- */

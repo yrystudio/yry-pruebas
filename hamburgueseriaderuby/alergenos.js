@@ -14,7 +14,7 @@
   function pinta() {
     var i = L.indexOf((document.documentElement.lang || 'es').slice(0, 2)); if (i < 0) i = 0;
     el.innerHTML = '<h4>' + TIT[i] + '</h4><div class="alg-gr">' + A.map(function (a) {
-      var u = base + 'img/al/' + a[0] + '.png';
+      var u = base + ((document.body && document.body.dataset.base) || '') + 'img/al/' + a[0] + '.png';
       return '<span><i style="-webkit-mask-image:url(' + u + ');mask-image:url(' + u + ')"></i><small>' + a[i + 1] + '</small></span>';
     }).join('') + '</div>';
   }

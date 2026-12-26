@@ -231,7 +231,7 @@
       ['Margarita', 6.50],
       ['Espresso Martini', 6.50]
     ] },
-    { id: 'copas', n: ['Copas', 'Spirits', 'Alcools', 'Spirituosen'], s: ['ginebra, ron, whisky, vodka', 'gin, rum, whisky, vodka', 'gin, rhum, whisky, vodka', 'Gin, Rum, Whisky, Wodka'], it: [
+    { id: 'copas', n: ['Copas', 'Spirits', 'Alcools', 'Spirituosen'], s: ['ginebra · ron · whisky · vodka', 'gin · rum · whisky · vodka', 'gin · rhum · whisky · vodka', 'Gin · Rum · Whisky · Wodka'], it: [
       ['Beefeater', 3.80],
       ['Beefeater Pink', 3.80],
       ['Seagram’s Dry', 4.00],
@@ -275,11 +275,11 @@
   /* ---------- TEXTOS ---------- */
   var T = {
     es: {},
-    en: { consultar: 'Ask', h1: 'Home cooking, Spanish and Moroccan', lead: 'Breakfasts, toast, sandwiches and daily dishes, plus our traditional Moroccan cuisine: tagines, couscous on Fridays and mint tea. On Calle Fajardo, right in the centre of Arrecife.', telD: 'Call us to book or ask about the menu of the day', mapAbrir: 'Open in Google Maps', rTop: 'Review', nCarta: 'Menu', nRes: 'Reviews', nDonde: 'Find us', fLocal: 'Our place', fComida: 'Made to order, all halal', bCarta: 'See the menu', bLlegar: 'Directions', bLlamar: 'Call', cCap: 'Our menu', cT: 'The menu', nota: 'Allergies or intolerances? Ask us and we will tell you the allergens in each dish.', rT: 'Did you enjoy it?', rD: 'Your opinion helps us a lot. Leave us a Google review, it only takes a minute.', rB: 'Write a review', rV: 'Read the reviews', dCap: 'See you soon', dT: 'Find us', hT: 'Opening hours', abierto: 'Open now, until ', cerrado: 'Closed now', abre: 'opens ', hoy: 'today at ', dia: ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'], closed: 'Closed' },
-    fr: { consultar: 'Nous demander', h1: 'Cuisine maison, espagnole et marocaine', lead: 'Petits-déjeuners, tartines, sandwichs et plats du jour, et notre cuisine marocaine traditionnelle : tajines, couscous le vendredi et thé à la menthe. Rue Fajardo, en plein centre d’Arrecife.', telD: 'Appelez-nous pour réserver ou connaître le menu du jour', mapAbrir: 'Ouvrir dans Google Maps', rTop: 'Avis', nCarta: 'Carte', nRes: 'Avis', nDonde: 'Nous trouver', fLocal: 'Notre salle', fComida: 'Préparé minute, tout halal', bCarta: 'Voir la carte', bLlegar: 'Itinéraire', bLlamar: 'Appeler', cCap: 'Notre carte', cT: 'La carte', nota: 'Allergies ou intolérances ? Demandez-nous, nous vous indiquerons les allergènes de chaque plat.', rT: 'Vous avez aimé ?', rD: 'Votre avis nous aide beaucoup. Laissez-nous un avis Google, cela ne prend qu’une minute.', rB: 'Écrire un avis', rV: 'Lire les avis', dCap: 'À bientôt', dT: 'Nous trouver', hT: 'Horaires', abierto: 'Ouvert, jusqu’à ', cerrado: 'Fermé', abre: 'ouvre ', hoy: 'aujourd’hui à ', dia: ['Dimanche', 'Lundi', 'Mardi', 'Mercredi', 'Jeudi', 'Vendredi', 'Samedi'], closed: 'Fermé' },
-    de: { consultar: 'Auf Anfrage', h1: 'Hausmannskost, spanisch und marokkanisch', lead: 'Frühstück, Toasts, Brötchen und Tagesgerichte sowie unsere traditionelle marokkanische Küche: Tajine, freitags Couscous und Minztee. In der Calle Fajardo, mitten im Zentrum von Arrecife.', telD: 'Rufen Sie uns an für Reservierungen oder das Tagesmenü', mapAbrir: 'In Google Maps öffnen', rTop: 'Bewerten', nCarta: 'Speisekarte', nRes: 'Bewertungen', nDonde: 'Anfahrt', fLocal: 'Unser Lokal', fComida: 'Frisch zubereitet, alles halal', bCarta: 'Speisekarte ansehen', bLlegar: 'Route', bLlamar: 'Anrufen', cCap: 'Unsere Karte', cT: 'Speisekarte', nota: 'Allergien oder Unverträglichkeiten? Fragen Sie uns nach den Allergenen jedes Gerichts.', rT: 'Hat es Ihnen geschmeckt?', rD: 'Ihre Meinung hilft uns sehr. Hinterlassen Sie uns eine Google-Bewertung, es dauert nur eine Minute.', rB: 'Bewertung schreiben', rV: 'Bewertungen lesen', dCap: 'Bis bald', dT: 'Anfahrt', hT: 'Öffnungszeiten', abierto: 'Jetzt geöffnet, bis ', cerrado: 'Jetzt geschlossen', abre: 'öffnet ', hoy: 'heute um ', dia: ['Sonntag', 'Montag', 'Dienstag', 'Mittwoch', 'Donnerstag', 'Freitag', 'Samstag'], closed: 'Geschlossen' }
+    en: { consultar: 'Ask', h1: 'Home cooking, Spanish and Moroccan', lead: 'Breakfasts, toast, sandwiches and daily dishes, plus our traditional Moroccan cuisine: tagines, couscous on Fridays and mint tea. On Calle Fajardo, right in the centre of Arrecife.', telD: 'Call us to book or ask about the menu of the day', mapAbrir: 'Open in Google Maps', rTop: 'Review', nCarta: 'Menu', nRes: 'Reviews', nDonde: 'Find us', fLocal: 'Our place', fComida: 'Made to order, all halal', bCarta: 'See the menu', bLlegar: 'Directions', bLlamar: 'Call', cCap: 'Our menu', cT: 'The menu', nota: 'Allergies or intolerances? Ask us and we will tell you the allergens in each dish.', rT: 'Did you enjoy it?', rD: 'Your opinion helps us a lot. Leave us a Google review, it only takes a minute.', rB: 'Write a review', rV: 'Read the reviews', dCap: 'See you soon', dT: 'Find us', hT: 'Opening hours', abierto: 'Open now · until ', cerrado: 'Closed now', abre: 'Opens ', hoy: 'today at ', dia: ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'], closed: 'Closed' },
+    fr: { consultar: 'Nous demander', h1: 'Cuisine maison, espagnole et marocaine', lead: 'Petits-déjeuners, tartines, sandwichs et plats du jour, et notre cuisine marocaine traditionnelle : tajines, couscous le vendredi et thé à la menthe. Rue Fajardo, en plein centre d’Arrecife.', telD: 'Appelez-nous pour réserver ou connaître le menu du jour', mapAbrir: 'Ouvrir dans Google Maps', rTop: 'Avis', nCarta: 'Carte', nRes: 'Avis', nDonde: 'Nous trouver', fLocal: 'Notre salle', fComida: 'Préparé minute, tout halal', bCarta: 'Voir la carte', bLlegar: 'Itinéraire', bLlamar: 'Appeler', cCap: 'Notre carte', cT: 'La carte', nota: 'Allergies ou intolérances ? Demandez-nous, nous vous indiquerons les allergènes de chaque plat.', rT: 'Vous avez aimé ?', rD: 'Votre avis nous aide beaucoup. Laissez-nous un avis Google, cela ne prend qu’une minute.', rB: 'Écrire un avis', rV: 'Lire les avis', dCap: 'À bientôt', dT: 'Nous trouver', hT: 'Horaires', abierto: 'Ouvert · jusqu’à ', cerrado: 'Fermé', abre: 'Ouvre ', hoy: 'aujourd’hui à ', dia: ['Dimanche', 'Lundi', 'Mardi', 'Mercredi', 'Jeudi', 'Vendredi', 'Samedi'], closed: 'Fermé' },
+    de: { consultar: 'Auf Anfrage', h1: 'Hausmannskost, spanisch und marokkanisch', lead: 'Frühstück, Toasts, Brötchen und Tagesgerichte sowie unsere traditionelle marokkanische Küche: Tajine, freitags Couscous und Minztee. In der Calle Fajardo, mitten im Zentrum von Arrecife.', telD: 'Rufen Sie uns an für Reservierungen oder das Tagesmenü', mapAbrir: 'In Google Maps öffnen', rTop: 'Bewerten', nCarta: 'Speisekarte', nRes: 'Bewertungen', nDonde: 'Anfahrt', fLocal: 'Unser Lokal', fComida: 'Frisch zubereitet, alles halal', bCarta: 'Speisekarte ansehen', bLlegar: 'Route', bLlamar: 'Anrufen', cCap: 'Unsere Karte', cT: 'Speisekarte', nota: 'Allergien oder Unverträglichkeiten? Fragen Sie uns nach den Allergenen jedes Gerichts.', rT: 'Hat es Ihnen geschmeckt?', rD: 'Ihre Meinung hilft uns sehr. Hinterlassen Sie uns eine Google-Bewertung, es dauert nur eine Minute.', rB: 'Bewertung schreiben', rV: 'Bewertungen lesen', dCap: 'Bis bald', dT: 'Anfahrt', hT: 'Öffnungszeiten', abierto: 'Jetzt geöffnet · bis ', cerrado: 'Jetzt geschlossen', abre: 'Öffnet ', hoy: 'heute um ', dia: ['Sonntag', 'Montag', 'Dienstag', 'Mittwoch', 'Donnerstag', 'Freitag', 'Samstag'], closed: 'Geschlossen' }
   };
-  var ES = { consultar: 'Consultar', abierto: 'Abierto ahora, hasta las ', cerrado: 'Cerrado ahora', abre: 'abre ', hoy: 'hoy a las ', dia: ['Domingo', 'Lunes', 'Martes', 'Miércoles', 'Jueves', 'Viernes', 'Sábado'], closed: 'Cerrado' };
+  var ES = { consultar: 'Consultar', abierto: 'Abierto ahora · hasta las ', cerrado: 'Cerrado ahora', abre: 'Abre ', hoy: 'hoy a las ', dia: ['Domingo', 'Lunes', 'Martes', 'Miércoles', 'Jueves', 'Viernes', 'Sábado'], closed: 'Cerrado' };
   var LANGS = ['es', 'en', 'fr', 'de'];
 
   var $ = function (s) { return document.querySelector(s); };
@@ -304,8 +304,8 @@
   }
 
   function carta() {
-    $('#tabs').innerHTML = CARTA.map(function (c, i) { return '<button data-c="' + c.id + '" aria-pressed="' + (i === 0) + '">' + esc(c.n[li()]) + '</button>'; }).join('');
-    $('#menu').innerHTML = CARTA.map(function (c) {
+    if ($('#tabs')) $('#tabs').innerHTML = CARTA.map(function (c, i) { return '<button data-c="' + c.id + '" aria-pressed="' + (i === 0) + '">' + esc(c.n[li()]) + '</button>'; }).join('');
+    if ($('#menu')) $('#menu').innerHTML = CARTA.map(function (c) {
       return '<div class="cat" id="c-' + c.id + '"><h3>' + esc(c.n[li()]) + (c.s ? ' <small>' + esc(c.s[li()]) + '</small>' : '') + '</h3><div class="items">' +
         c.it.map(function (x) {
           var d = x[2] ? x[2] + '.' : '';
@@ -316,20 +316,21 @@
 
   function horario() {
     var now = new Date(), d = now.getDay(), orden = [1, 2, 3, 4, 5, 6, 0];
-    $('#hor').innerHTML = orden.map(function (k) {
+    if ($('#hor')) $('#hor').innerHTML = orden.map(function (k) {
       var h = HORARIO[k];
-      return '<tr' + (k === d ? ' class="hoy"' : '') + '><td>' + tx('dia')[k] + '</td><td>' + (h ? h[0] + ' a ' + h[1] : tx('closed')) + '</td></tr>';
+      return '<tr' + (k === d ? ' class="hoy"' : '') + '><td>' + tx('dia')[k] + '</td><td>' + (h ? h[0] + ' – ' + h[1] : tx('closed')) + '</td></tr>';
     }).join('');
     var mins = function (s) { var p = s.split(':'); return +p[0] * 60 + +p[1]; };
     var m = now.getHours() * 60 + now.getMinutes(), h = HORARIO[d], est = $('#estado'), msg;
+    if (!est) return;
     var fin = function (x) { var e = mins(x[1]); return e <= mins(x[0]) ? e + 1440 : e; };
     var ay = HORARIO[(d + 6) % 7];
     if (ay && fin(ay) > 1440 && m < fin(ay) - 1440) { est.classList.add('abierto'); msg = tx('abierto') + ay[1]; }
     else if (h && m >= mins(h[0]) && m < fin(h)) { est.classList.add('abierto'); msg = tx('abierto') + h[1]; }
     else {
       est.classList.remove('abierto'); msg = tx('cerrado');
-      if (h && m < mins(h[0])) msg += ', ' + tx('abre') + tx('hoy') + h[0];
-      else { for (var i = 1; i <= 7; i++) { var k = (d + i) % 7; if (HORARIO[k]) { msg += ', ' + tx('abre') + tx('dia')[k].toLowerCase() + ' ' + HORARIO[k][0]; break; } } }
+      if (h && m < mins(h[0])) msg += ' · ' + tx('abre') + tx('hoy') + h[0];
+      else { for (var i = 1; i <= 7; i++) { var k = (d + i) % 7; if (HORARIO[k]) { msg += ' · ' + tx('abre') + tx('dia')[k].toLowerCase() + ' ' + HORARIO[k][0]; break; } } }
     }
     est.querySelector('span').textContent = msg;
   }
@@ -345,7 +346,7 @@
   });
 
   /* pestañas de la carta */
-  $('#tabs').addEventListener('click', function (e) {
+  if ($('#tabs')) $('#tabs').addEventListener('click', function (e) {
     var b = e.target.closest('button'); if (!b) return;
     var el = document.getElementById('c-' + b.dataset.c);
     window.scrollTo({ top: el.getBoundingClientRect().top + window.scrollY - 130, behavior: 'smooth' });
@@ -353,7 +354,7 @@
   window.addEventListener('scroll', function () {
     var act = CARTA[0].id;
     CARTA.forEach(function (c) { var el = document.getElementById('c-' + c.id); if (el && el.getBoundingClientRect().top < 160) act = c.id; });
-    $('#tabs').querySelectorAll('button').forEach(function (b) {
+    ($('#tabs') ? $('#tabs').querySelectorAll('button') : []).forEach(function (b) {
       var on = b.dataset.c === act;
       if (on && b.getAttribute('aria-pressed') !== 'true') b.scrollIntoView({ block: 'nearest', inline: 'center' });
       b.setAttribute('aria-pressed', String(on));
@@ -366,7 +367,7 @@
   }, { threshold: .12 }) : null;
   document.querySelectorAll('.rv').forEach(function (el) { io ? io.observe(el) : el.classList.add('on'); });
 
-  $('#y').textContent = new Date().getFullYear();
+  if ($('#y')) $('#y').textContent = new Date().getFullYear();
 })();
 
 /* Si el navegador bloquea el mapa (o no carga), se ve la tarjeta con el enlace a Google Maps. */

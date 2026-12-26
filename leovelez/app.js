@@ -1,4 +1,3 @@
-document.documentElement.classList.add('js');
 /* Leo Vélez · Tattoo Tenerife — web de YRY (yry.es). Idiomas ES/EN/FR/DE. Citas en Firebase. */
 'use strict';
 (function () {
@@ -157,10 +156,10 @@ document.documentElement.classList.add('js');
     ultima = c;
     var est = { nueva: 'stNueva', confirmada: 'stConf', otra: 'stOtra', cancelada: 'stCanc' }[c.estado] || 'stNueva';
     var ok = $('#cita-ok');
-    ok.innerHTML = '<p class="eyebrow">' + t('okEye') + ', ' + esc(c.codigo || '') + '</p><h3>' + t(c.estado === 'confirmada' ? 'okTconf' : 'okT') + '</h3>' +
+    ok.innerHTML = '<p class="eyebrow">' + t('okEye') + ' · ' + esc(c.codigo || '') + '</p><h3>' + t(c.estado === 'confirmada' ? 'okTconf' : 'okT') + '</h3>' +
       '<span class="estado ' + esc(c.estado) + '">' + t(est) + '</span>' +
       (c.nota ? '<p class="nota-leo"><b>Leo:</b> ' + esc(c.nota) + '</p>' : '') +
-      '<dl><dt>' + t('okFecha') + '</dt><dd>' + fechaTxt(c.fecha) + (c.hora ? ', ' + esc(c.hora) : ', ' + t('fr_' + c.franja)) + '</dd><dt>' + t('okTat') + '</dt><dd>' + esc(c.zona) + ', ' + esc(c.tam) + ', ' + esc(c.estilo) + '</dd><dt>' + t('okNom') + '</dt><dd>' + esc(c.nombre) + '</dd></dl>' +
+      '<dl><dt>' + t('okFecha') + '</dt><dd>' + fechaTxt(c.fecha) + (c.hora ? ' · ' + esc(c.hora) : ' · ' + t('fr_' + c.franja)) + '</dd><dt>' + t('okTat') + '</dt><dd>' + esc(c.zona) + ' · ' + esc(c.tam) + ' · ' + esc(c.estilo) + '</dd><dt>' + t('okNom') + '</dt><dd>' + esc(c.nombre) + '</dd></dl>' +
       '<p class="pequeno">' + t(c.estado === 'nueva' ? 'okEspera' : 'okLlama') + '</p>' +
       '<div class="acc2"><a class="btn btn-o" href="tel:+34609158389">' + t('okLlamar') + '</a><button class="btn btn-o" type="button" id="otra-cita">' + t('okOtra') + '</button></div>';
     fm.hidden = true; ok.hidden = false;

@@ -38,7 +38,7 @@
       { n: ['Pimientos de padrón', 'Padrón peppers', 'Piments de Padrón', 'Padrón-Paprika'], p: [['r', 7.5]] },
       { n: ['Pimientos del piquillo', 'Piquillo peppers', 'Piments piquillo', 'Piquillo-Paprika'], p: [['r', 7.5]] },
       { n: ['Verduras asadas', 'Roasted vegetables', 'Légumes rôtis', 'Geröstetes Gemüse'], p: [['m', 8.5], ['r', 10]] },
-      { n: ['Salchichas', 'Sausages', 'Saucisses', 'Würstchen'], p: [['m', 4], ['r', 6]], d: ['½ ración unas 6 unidades, ración unas 10', '½ portion approx. 6, portion approx. 10', '½ portion env. 6 pièces, portion env. 10', '½ Portion ca. 6 Stück, Portion ca. 10'] },
+      { n: ['Salchichas', 'Sausages', 'Saucisses', 'Würstchen'], p: [['m', 4], ['r', 6]], d: ['½ ración unas 6 unidades · ración unas 10', '½ portion approx. 6 · portion approx. 10', '½ portion env. 6 pièces · portion env. 10', '½ Portion ca. 6 Stück · Portion ca. 10'] },
       { n: ['Chistorra', 'Chistorra sausage', 'Chistorra', 'Chistorra-Wurst'], p: [['u', 4.1]] },
       { n: ['Morcilla dulce', 'Sweet black pudding', 'Boudin sucré', 'Süße Blutwurst'], p: [['u', 3.5]] },
       { n: ['Butifarra / chorizo parrillero', 'Butifarra / grilling chorizo', 'Butifarra / chorizo à griller', 'Butifarra / Grill-Chorizo'], p: [['u', 2.1]] },
@@ -104,11 +104,11 @@
 
   /* ---------- TEXTOS ---------- */
   var T = {
-    en: { bLlamarC: 'Call', rTop: 'Review', nCarta: 'Menu', nVinos: 'Wine list', nDonde: 'Find us', sub: 'Grilled meats, Canarian cooking, Wine cellar', lead: 'Since 1973 on the La Esperanza road in La Laguna: beef T-bones on the grill, suckling pig and lamb roasted Castilian style, Canarian stews and grilled cheese, with a cellar of over 170 wines.', bCarta: 'See the menu', bLlamar: 'Call to book', bLlegar: 'Directions', cK: 'Our menu', cT: 'The menu', vK: 'The cellar', vT: 'Wine list', vS: 'Price per bottle.', nota: 'Allergies or intolerances? Ask our staff and we will tell you the allergens in each dish.', resT: 'Book your table', resD: 'Call us to book, especially at weekends and if you want to sit on the terrace.', rT: 'Did you enjoy it?', rD: 'Leave us a review on Google, it helps us a lot.', rB: 'Write a review', dK: 'See you soon', dT: 'Find us', hT: 'Opening hours', since: 'since 1973', abierto: 'Open now, until ', cerrado: 'Closed now', abre: 'opens ', hoy: 'today at ', dia: ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'], closed: 'Closed' },
-    fr: { bLlamarC: 'Appeler', rTop: 'Avis', nCarta: 'Carte', nVinos: 'Vins', nDonde: 'Nous trouver', sub: 'Viandes à la braise, Cuisine canarienne, Cave', lead: 'Depuis 1973 sur la route de La Esperanza, à La Laguna : côtes de bœuf à la braise, cochon de lait et agneau rôtis à la castillane, potages canariens et fromage grillé, avec une cave de plus de 170 vins.', bCarta: 'Voir la carte', bLlamar: 'Réserver par téléphone', bLlegar: 'Itinéraire', cK: 'Notre carte', cT: 'La carte', vK: 'La cave', vT: 'Carte des vins', vS: 'Prix à la bouteille.', nota: 'Allergies ou intolérances ? Demandez-nous les allergènes de chaque plat.', resT: 'Réservez votre table', resD: 'Appelez-nous pour réserver, surtout le week-end ou pour la terrasse.', rT: 'Vous avez aimé ?', rD: 'Laissez-nous un avis sur Google, cela nous aide beaucoup.', rB: 'Écrire un avis', dK: 'À bientôt', dT: 'Nous trouver', hT: 'Horaires', since: 'depuis 1973', abierto: 'Ouvert, jusqu’à ', cerrado: 'Fermé', abre: 'ouvre ', hoy: 'aujourd’hui à ', dia: ['Dimanche', 'Lundi', 'Mardi', 'Mercredi', 'Jeudi', 'Vendredi', 'Samedi'], closed: 'Fermé' },
-    de: { bLlamarC: 'Anrufen', rTop: 'Bewerten', nCarta: 'Speisekarte', nVinos: 'Weinkarte', nDonde: 'Anfahrt', sub: 'Grillfleisch, Kanarische Küche, Weinkeller', lead: 'Seit 1973 an der Straße nach La Esperanza in La Laguna: Rinderkoteletts vom Grill, Spanferkel und Lamm nach kastilischer Art, kanarische Eintöpfe und gegrillter Käse, dazu ein Keller mit über 170 Weinen.', bCarta: 'Speisekarte ansehen', bLlamar: 'Anrufen und reservieren', bLlegar: 'Route', cK: 'Unsere Karte', cT: 'Speisekarte', vK: 'Der Keller', vT: 'Weinkarte', vS: 'Preis pro Flasche.', nota: 'Allergien oder Unverträglichkeiten? Fragen Sie unser Personal nach den Allergenen.', resT: 'Tisch reservieren', resD: 'Rufen Sie uns zum Reservieren an, besonders am Wochenende oder für die Terrasse.', rT: 'Hat es Ihnen geschmeckt?', rD: 'Hinterlassen Sie uns eine Bewertung auf Google, das hilft uns sehr.', rB: 'Bewertung schreiben', dK: 'Bis bald', dT: 'Anfahrt', hT: 'Öffnungszeiten', since: 'seit 1973', abierto: 'Jetzt geöffnet, bis ', cerrado: 'Jetzt geschlossen', abre: 'öffnet ', hoy: 'heute um ', dia: ['Sonntag', 'Montag', 'Dienstag', 'Mittwoch', 'Donnerstag', 'Freitag', 'Samstag'], closed: 'Geschlossen' }
+    en: { bLlamarC: 'Call', rTop: 'Review', nCarta: 'Menu', nVinos: 'Wine list', nDonde: 'Find us', sub: 'Grilled meats · Canarian cooking · Wine cellar', lead: 'Since 1973 on the La Esperanza road in La Laguna: beef T-bones on the grill, suckling pig and lamb roasted Castilian style, Canarian stews and grilled cheese, with a cellar of over 170 wines.', bCarta: 'See the menu', bLlamar: 'Call to book', bLlegar: 'Directions', cK: 'Our menu', cT: 'The menu', vK: 'The cellar', vT: 'Wine list', vS: 'Price per bottle.', nota: 'Allergies or intolerances? Ask our staff and we will tell you the allergens in each dish.', resT: 'Book your table', resD: 'Call us to book, especially at weekends and if you want to sit on the terrace.', rT: 'Did you enjoy it?', rD: 'Leave us a review on Google, it helps us a lot.', rB: 'Write a review', dK: 'See you soon', dT: 'Find us', hT: 'Opening hours', since: 'since 1973', abierto: 'Open now · until ', cerrado: 'Closed now', abre: 'Opens ', hoy: 'today at ', dia: ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'], closed: 'Closed' },
+    fr: { bLlamarC: 'Appeler', rTop: 'Avis', nCarta: 'Carte', nVinos: 'Vins', nDonde: 'Nous trouver', sub: 'Viandes à la braise · Cuisine canarienne · Cave', lead: 'Depuis 1973 sur la route de La Esperanza, à La Laguna : côtes de bœuf à la braise, cochon de lait et agneau rôtis à la castillane, potages canariens et fromage grillé, avec une cave de plus de 170 vins.', bCarta: 'Voir la carte', bLlamar: 'Réserver par téléphone', bLlegar: 'Itinéraire', cK: 'Notre carte', cT: 'La carte', vK: 'La cave', vT: 'Carte des vins', vS: 'Prix à la bouteille.', nota: 'Allergies ou intolérances ? Demandez-nous les allergènes de chaque plat.', resT: 'Réservez votre table', resD: 'Appelez-nous pour réserver, surtout le week-end ou pour la terrasse.', rT: 'Vous avez aimé ?', rD: 'Laissez-nous un avis sur Google, cela nous aide beaucoup.', rB: 'Écrire un avis', dK: 'À bientôt', dT: 'Nous trouver', hT: 'Horaires', since: 'depuis 1973', abierto: 'Ouvert · jusqu’à ', cerrado: 'Fermé', abre: 'Ouvre ', hoy: 'aujourd’hui à ', dia: ['Dimanche', 'Lundi', 'Mardi', 'Mercredi', 'Jeudi', 'Vendredi', 'Samedi'], closed: 'Fermé' },
+    de: { bLlamarC: 'Anrufen', rTop: 'Bewerten', nCarta: 'Speisekarte', nVinos: 'Weinkarte', nDonde: 'Anfahrt', sub: 'Grillfleisch · Kanarische Küche · Weinkeller', lead: 'Seit 1973 an der Straße nach La Esperanza in La Laguna: Rinderkoteletts vom Grill, Spanferkel und Lamm nach kastilischer Art, kanarische Eintöpfe und gegrillter Käse, dazu ein Keller mit über 170 Weinen.', bCarta: 'Speisekarte ansehen', bLlamar: 'Anrufen und reservieren', bLlegar: 'Route', cK: 'Unsere Karte', cT: 'Speisekarte', vK: 'Der Keller', vT: 'Weinkarte', vS: 'Preis pro Flasche.', nota: 'Allergien oder Unverträglichkeiten? Fragen Sie unser Personal nach den Allergenen.', resT: 'Tisch reservieren', resD: 'Rufen Sie uns zum Reservieren an, besonders am Wochenende oder für die Terrasse.', rT: 'Hat es Ihnen geschmeckt?', rD: 'Hinterlassen Sie uns eine Bewertung auf Google, das hilft uns sehr.', rB: 'Bewertung schreiben', dK: 'Bis bald', dT: 'Anfahrt', hT: 'Öffnungszeiten', since: 'seit 1973', abierto: 'Jetzt geöffnet · bis ', cerrado: 'Jetzt geschlossen', abre: 'Öffnet ', hoy: 'heute um ', dia: ['Sonntag', 'Montag', 'Dienstag', 'Mittwoch', 'Donnerstag', 'Freitag', 'Samstag'], closed: 'Geschlossen' }
   };
-  var ES = { abierto: 'Abierto ahora, hasta las ', cerrado: 'Cerrado ahora', abre: 'abre ', hoy: 'hoy a las ', dia: ['Domingo', 'Lunes', 'Martes', 'Miércoles', 'Jueves', 'Viernes', 'Sábado'], closed: 'Cerrado' };
+  var ES = { abierto: 'Abierto ahora · hasta las ', cerrado: 'Cerrado ahora', abre: 'Abre ', hoy: 'hoy a las ', dia: ['Domingo', 'Lunes', 'Martes', 'Miércoles', 'Jueves', 'Viernes', 'Sábado'], closed: 'Cerrado' };
   var LANGS = ['es', 'en', 'fr', 'de'];
 
   var $ = function (s) { return document.querySelector(s); };
@@ -136,14 +136,14 @@
 
   function carta() {
     var tabs = CARTA.map(function (c) { return [c.id, c.n[li()]]; }).concat([['vinos', T[L] ? T[L].nVinos : 'Vinos']]);
-    $('#tabs').innerHTML = tabs.map(function (t, i) { return '<button data-c="' + t[0] + '" aria-pressed="' + (i === 0) + '">' + esc(t[1]) + '</button>'; }).join('');
-    $('#menu').innerHTML = CARTA.map(function (c) {
+    if ($('#tabs')) $('#tabs').innerHTML = tabs.map(function (t, i) { return '<button data-c="' + t[0] + '" aria-pressed="' + (i === 0) + '">' + esc(t[1]) + '</button>'; }).join('');
+    if ($('#menu')) $('#menu').innerHTML = CARTA.map(function (c) {
       return '<div class="grp" id="c-' + c.id + '"><h3>' + esc(c.n[li()]) + '</h3>' + (c.s ? '<p class="sub">' + esc(c.s[li()]) + '</p>' : '') + '<div class="items">' +
         c.it.map(function (x) {
           return '<div class="it"><div class="nm"><b>' + esc(x.n[li()]) + '</b>' + (x.d ? '<p>' + esc(x.d[li()]) + '</p>' : '') + '</div>' + precios(x.p) + '</div>';
         }).join('') + '</div></div>';
     }).join('');
-    $('#vinos-l').innerHTML = VINOS.map(function (v) {
+    if ($('#vinos-l')) $('#vinos-l').innerHTML = VINOS.map(function (v) {
       return '<div class="vg"><h4>' + esc(v.n[li()]) + '</h4><ul>' + v.l.map(function (w) { return '<li><span>' + esc(w[0]) + '</span><i></i><b>' + eur(w[1]) + '</b></li>'; }).join('') + '</ul></div>';
     }).join('');
   }
@@ -151,13 +151,14 @@
   var mins = function (s) { var p = s.split(':'); return +p[0] * 60 + +p[1]; };
   function horario() {
     var now = new Date(), d = now.getDay(), m = now.getHours() * 60 + now.getMinutes(), orden = [1, 2, 3, 4, 5, 6, 0];
-    $('#hor').innerHTML = orden.map(function (k) { var h = HORARIO[k]; return '<tr' + (k === d ? ' class="hoy"' : '') + '><td>' + tx('dia')[k] + '</td><td>' + (h ? h[0] + ' a ' + h[1] : tx('closed')) + '</td></tr>'; }).join('');
+    if ($('#hor')) $('#hor').innerHTML = orden.map(function (k) { var h = HORARIO[k]; return '<tr' + (k === d ? ' class="hoy"' : '') + '><td>' + tx('dia')[k] + '</td><td>' + (h ? h[0] + ' – ' + h[1] : tx('closed')) + '</td></tr>'; }).join('');
     var h = HORARIO[d], est = $('#estado'), msg;
+    if (!est) return;
     if (h && m >= mins(h[0]) && m < mins(h[1])) { est.classList.add('abierto'); msg = tx('abierto') + h[1]; }
     else {
       est.classList.remove('abierto'); msg = tx('cerrado');
-      if (h && m < mins(h[0])) msg += ', ' + tx('abre') + tx('hoy') + h[0];
-      else for (var i = 1; i <= 7; i++) { var k = (d + i) % 7; if (HORARIO[k]) { msg += ', ' + tx('abre') + tx('dia')[k].toLowerCase() + ' ' + HORARIO[k][0]; break; } }
+      if (h && m < mins(h[0])) msg += ' · ' + tx('abre') + tx('hoy') + h[0];
+      else for (var i = 1; i <= 7; i++) { var k = (d + i) % 7; if (HORARIO[k]) { msg += ' · ' + tx('abre') + tx('dia')[k].toLowerCase() + ' ' + HORARIO[k][0]; break; } }
     }
     est.querySelector('span').textContent = msg;
   }
@@ -172,14 +173,14 @@
   });
   var ids = function () { return CARTA.map(function (c) { return c.id; }).concat(['vinos']); };
   var sec = function (id) { return document.getElementById(id === 'vinos' ? 'vinos' : 'c-' + id); };
-  $('#tabs').addEventListener('click', function (e) {
+  if ($('#tabs')) $('#tabs').addEventListener('click', function (e) {
     var b = e.target.closest('button'); if (!b) return;
     window.scrollTo({ top: sec(b.dataset.c).getBoundingClientRect().top + window.scrollY - 124, behavior: 'smooth' });
   });
   window.addEventListener('scroll', function () {
     var act = ids()[0];
     ids().forEach(function (id) { var el = sec(id); if (el && el.getBoundingClientRect().top < 170) act = id; });
-    $('#tabs').querySelectorAll('button').forEach(function (b) {
+    ($('#tabs') ? $('#tabs').querySelectorAll('button') : []).forEach(function (b) {
       var on = b.dataset.c === act;
       if (on && b.getAttribute('aria-pressed') !== 'true') { var tb = $('#tabs'); tb.scrollTo({ left: b.offsetLeft - tb.clientWidth / 2 + b.clientWidth / 2, behavior: 'smooth' }); }
       b.setAttribute('aria-pressed', String(on));
@@ -188,5 +189,5 @@
 
   var io = 'IntersectionObserver' in window ? new IntersectionObserver(function (es) { es.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add('on'); io.unobserve(en.target); } }); }, { threshold: .1 }) : null;
   document.querySelectorAll('.rv').forEach(function (el) { io ? io.observe(el) : el.classList.add('on'); });
-  $('#y').textContent = new Date().getFullYear();
+  if ($('#y')) $('#y').textContent = new Date().getFullYear();
 })();

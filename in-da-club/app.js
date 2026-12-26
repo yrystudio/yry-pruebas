@@ -13,7 +13,7 @@
   };
 
   /* ---------- CARTA ----------
-     p: precio, p: [a, b] dos tamaños (los nombres en «t» de la categoría), d: descripción en es/en/fr/de */
+     p: precio · p: [a, b] dos tamaños (los nombres en «t» de la categoría) · d: descripción en es/en/fr/de */
   var CARTA = [
     { id: 'hamb', n: ['Hamburguesas', 'Burgers', 'Burgers', 'Burger'], it: [
       { n: 'In Da Club', p: 8, d: ['Pan brioche, queso cheddar, salsa de miel y mostaza, canónigos, tomate, cebolla caramelizada, huevo, bacon y nuestra carne de ternera 100 % vacuno.', 'Brioche bun, cheddar, honey mustard sauce, lamb’s lettuce, tomato, caramelised onion, egg, bacon and our 100 % beef patty.', 'Pain brioche, cheddar, sauce miel-moutarde, mâche, tomate, oignon caramélisé, œuf, bacon et notre steak 100 % bœuf.', 'Briochebrötchen, Cheddar, Honig-Senf-Soße, Feldsalat, Tomate, karamellisierte Zwiebeln, Ei, Bacon und unser Patty aus 100 % Rind.'] },
@@ -89,11 +89,11 @@
 
   /* ---------- TEXTOS ---------- */
   var T = {
-    en: { rTop: 'Review', nCarta: 'Menu', nFiesta: 'Celebrations', nDonde: 'Find us', lead: 'Burgers, metre-long sausages, tapas and cocktails with great music. From dinner to party without moving, right in the centre of La Laguna.', bCarta: 'See the menu', bLlegar: 'Directions', bLlamar: 'Call', cK: 'the menu', cT: 'Food & drinks', nota: 'Allergies or intolerances? Ask us and we will tell you the allergens in each dish.', eK: 'next event', eB: 'Buy tickets', fK: 'celebrating?', fT: 'Birthdays, parties & groups', fD: 'Dinner, drinks and music in one place. Message us on Instagram and we will set up your celebration.', fB: 'Message us on Instagram', rT: 'Had a good time?', rD: 'Tell people on Google: your review helps us a lot and only takes a minute.', rB: 'Write a review', rV: 'Read the reviews', dK: 'see you soon', dT: 'Find us', hT: 'Opening hours', abierto: 'Open now, until ', cerrado: 'Closed now', abre: 'opens ', hoy: 'today at ', dia: ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'], closed: 'Closed' },
-    fr: { rTop: 'Avis', nCarta: 'Carte', nFiesta: 'Fêtes', nDonde: 'Nous trouver', lead: 'Burgers, saucisses au mètre, tapas et cocktails avec de la bonne musique. Du dîner à la fête sans bouger, en plein centre de La Laguna.', bCarta: 'Voir la carte', bLlegar: 'Itinéraire', bLlamar: 'Appeler', cK: 'la carte', cT: 'À manger et à boire', nota: 'Allergies ou intolérances ? Demandez-nous les allergènes de chaque plat.', eK: 'prochain événement', eB: 'Acheter des billets', fK: 'une fête ?', fT: 'Anniversaires, fêtes et groupes', fD: 'Dîner, verres et musique au même endroit. Écrivez-nous sur Instagram et nous préparons votre fête.', fB: 'Écrivez-nous sur Instagram', rT: 'Vous avez passé un bon moment ?', rD: 'Dites-le sur Google : votre avis nous aide beaucoup et ne prend qu’une minute.', rB: 'Écrire un avis', rV: 'Lire les avis', dK: 'à bientôt', dT: 'Nous trouver', hT: 'Horaires', abierto: 'Ouvert, jusqu’à ', cerrado: 'Fermé', abre: 'ouvre ', hoy: 'aujourd’hui à ', dia: ['Dimanche', 'Lundi', 'Mardi', 'Mercredi', 'Jeudi', 'Vendredi', 'Samedi'], closed: 'Fermé' },
-    de: { rTop: 'Bewerten', nCarta: 'Karte', nFiesta: 'Feiern', nDonde: 'Anfahrt', lead: 'Burger, Meterwürste, Tapas und Cocktails mit guter Musik. Vom Abendessen bis zur Party ohne Ortswechsel, mitten in La Laguna.', bCarta: 'Karte ansehen', bLlegar: 'Route', bLlamar: 'Anrufen', cK: 'die karte', cT: 'Essen & Trinken', nota: 'Allergien oder Unverträglichkeiten? Fragen Sie uns nach den Allergenen.', eK: 'nächstes event', eB: 'Tickets kaufen', fK: 'was zu feiern?', fT: 'Geburtstage, Partys & Gruppen', fD: 'Essen, Drinks und Musik an einem Ort. Schreib uns auf Instagram und wir organisieren deine Feier.', fB: 'Auf Instagram schreiben', rT: 'Hat es dir gefallen?', rD: 'Erzähl es auf Google: Deine Bewertung hilft uns sehr und dauert nur eine Minute.', rB: 'Bewertung schreiben', rV: 'Bewertungen lesen', dK: 'bis bald', dT: 'Anfahrt', hT: 'Öffnungszeiten', abierto: 'Jetzt geöffnet, bis ', cerrado: 'Jetzt geschlossen', abre: 'öffnet ', hoy: 'heute um ', dia: ['Sonntag', 'Montag', 'Dienstag', 'Mittwoch', 'Donnerstag', 'Freitag', 'Samstag'], closed: 'Geschlossen' }
+    en: { rTop: 'Review', nCarta: 'Menu', nFiesta: 'Celebrations', nDonde: 'Find us', lead: 'Burgers, metre-long sausages, tapas and cocktails with great music. From dinner to party without moving, right in the centre of La Laguna.', bCarta: 'See the menu', bLlegar: 'Directions', bLlamar: 'Call', cK: 'the menu', cT: 'Food & drinks', nota: 'Allergies or intolerances? Ask us and we will tell you the allergens in each dish.', eK: 'next event', eB: 'Buy tickets', fK: 'celebrating?', fT: 'Birthdays, parties & groups', fD: 'Dinner, drinks and music in one place. Message us on Instagram and we will set up your celebration.', fB: 'Message us on Instagram', rT: 'Had a good time?', rD: 'Tell people on Google: your review helps us a lot and only takes a minute.', rB: 'Write a review', rV: 'Read the reviews', dK: 'see you soon', dT: 'Find us', hT: 'Opening hours', abierto: 'Open now · until ', cerrado: 'Closed now', abre: 'Opens ', hoy: 'today at ', dia: ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'], closed: 'Closed' },
+    fr: { rTop: 'Avis', nCarta: 'Carte', nFiesta: 'Fêtes', nDonde: 'Nous trouver', lead: 'Burgers, saucisses au mètre, tapas et cocktails avec de la bonne musique. Du dîner à la fête sans bouger, en plein centre de La Laguna.', bCarta: 'Voir la carte', bLlegar: 'Itinéraire', bLlamar: 'Appeler', cK: 'la carte', cT: 'À manger et à boire', nota: 'Allergies ou intolérances ? Demandez-nous les allergènes de chaque plat.', eK: 'prochain événement', eB: 'Acheter des billets', fK: 'une fête ?', fT: 'Anniversaires, fêtes et groupes', fD: 'Dîner, verres et musique au même endroit. Écrivez-nous sur Instagram et nous préparons votre fête.', fB: 'Écrivez-nous sur Instagram', rT: 'Vous avez passé un bon moment ?', rD: 'Dites-le sur Google : votre avis nous aide beaucoup et ne prend qu’une minute.', rB: 'Écrire un avis', rV: 'Lire les avis', dK: 'à bientôt', dT: 'Nous trouver', hT: 'Horaires', abierto: 'Ouvert · jusqu’à ', cerrado: 'Fermé', abre: 'Ouvre ', hoy: 'aujourd’hui à ', dia: ['Dimanche', 'Lundi', 'Mardi', 'Mercredi', 'Jeudi', 'Vendredi', 'Samedi'], closed: 'Fermé' },
+    de: { rTop: 'Bewerten', nCarta: 'Karte', nFiesta: 'Feiern', nDonde: 'Anfahrt', lead: 'Burger, Meterwürste, Tapas und Cocktails mit guter Musik. Vom Abendessen bis zur Party ohne Ortswechsel, mitten in La Laguna.', bCarta: 'Karte ansehen', bLlegar: 'Route', bLlamar: 'Anrufen', cK: 'die karte', cT: 'Essen & Trinken', nota: 'Allergien oder Unverträglichkeiten? Fragen Sie uns nach den Allergenen.', eK: 'nächstes event', eB: 'Tickets kaufen', fK: 'was zu feiern?', fT: 'Geburtstage, Partys & Gruppen', fD: 'Essen, Drinks und Musik an einem Ort. Schreib uns auf Instagram und wir organisieren deine Feier.', fB: 'Auf Instagram schreiben', rT: 'Hat es dir gefallen?', rD: 'Erzähl es auf Google: Deine Bewertung hilft uns sehr und dauert nur eine Minute.', rB: 'Bewertung schreiben', rV: 'Bewertungen lesen', dK: 'bis bald', dT: 'Anfahrt', hT: 'Öffnungszeiten', abierto: 'Jetzt geöffnet · bis ', cerrado: 'Jetzt geschlossen', abre: 'Öffnet ', hoy: 'heute um ', dia: ['Sonntag', 'Montag', 'Dienstag', 'Mittwoch', 'Donnerstag', 'Freitag', 'Samstag'], closed: 'Geschlossen' }
   };
-  var ES = { abierto: 'Abierto ahora, hasta las ', cerrado: 'Cerrado ahora', abre: 'abre ', hoy: 'hoy a las ', dia: ['Domingo', 'Lunes', 'Martes', 'Miércoles', 'Jueves', 'Viernes', 'Sábado'], closed: 'Cerrado' };
+  var ES = { abierto: 'Abierto ahora · hasta las ', cerrado: 'Cerrado ahora', abre: 'Abre ', hoy: 'hoy a las ', dia: ['Domingo', 'Lunes', 'Martes', 'Miércoles', 'Jueves', 'Viernes', 'Sábado'], closed: 'Cerrado' };
   var LANGS = ['es', 'en', 'fr', 'de'];
 
   var $ = function (s) { return document.querySelector(s); };
@@ -126,8 +126,8 @@
   }
 
   function carta() {
-    $('#tabs').innerHTML = CARTA.map(function (c, i) { return '<button data-c="' + c.id + '" aria-pressed="' + (i === 0) + '">' + esc(c.n[li()]) + '</button>'; }).join('');
-    $('#menu').innerHTML = CARTA.map(function (c) {
+    if ($('#tabs')) $('#tabs').innerHTML = CARTA.map(function (c, i) { return '<button data-c="' + c.id + '" aria-pressed="' + (i === 0) + '">' + esc(c.n[li()]) + '</button>'; }).join('');
+    if ($('#menu')) $('#menu').innerHTML = CARTA.map(function (c) {
       return '<div class="grp" id="c-' + c.id + '"><h3>' + esc(c.n[li()]) + '</h3>' + (c.s ? '<p class="sub">' + esc(c.s[li()]) + '</p>' : '') + '<div class="items">' +
         c.it.map(function (x) {
           var d = x.d && x.d[li()];
@@ -139,18 +139,19 @@
   var mins = function (s) { var p = s.split(':'); return +p[0] * 60 + +p[1]; };
   function horario() {
     var now = new Date(), d = now.getDay(), m = now.getHours() * 60 + now.getMinutes(), orden = [1, 2, 3, 4, 5, 6, 0];
-    $('#hor').innerHTML = orden.map(function (k) {
+    if ($('#hor')) $('#hor').innerHTML = orden.map(function (k) {
       var h = HORARIO[k];
-      return '<tr' + (k === d ? ' class="hoy"' : '') + '><td>' + tx('dia')[k] + '</td><td>' + (h ? h[0] + ' a ' + h[1] : tx('closed')) + '</td></tr>';
+      return '<tr' + (k === d ? ' class="hoy"' : '') + '><td>' + tx('dia')[k] + '</td><td>' + (h ? h[0] + ' – ' + h[1] : tx('closed')) + '</td></tr>';
     }).join('');
     var est = $('#estado'), msg, hoy = HORARIO[d], ayer = HORARIO[(d + 6) % 7], abierto = false, hasta = '';
+    if (!est) return;
     if (ayer && mins(ayer[1]) < mins(ayer[0]) && m < mins(ayer[1])) { abierto = true; hasta = ayer[1]; }
     if (hoy && m >= mins(hoy[0]) && (mins(hoy[1]) < mins(hoy[0]) || m < mins(hoy[1]))) { abierto = true; hasta = hoy[1]; }
     if (abierto) { est.classList.add('abierto'); msg = tx('abierto') + hasta; }
     else {
       est.classList.remove('abierto'); msg = tx('cerrado');
-      if (hoy && m < mins(hoy[0])) msg += ', ' + tx('abre') + tx('hoy') + hoy[0];
-      else for (var i = 1; i <= 7; i++) { var k = (d + i) % 7; if (HORARIO[k]) { msg += ', ' + tx('abre') + tx('dia')[k].toLowerCase() + ' ' + HORARIO[k][0]; break; } }
+      if (hoy && m < mins(hoy[0])) msg += ' · ' + tx('abre') + tx('hoy') + hoy[0];
+      else for (var i = 1; i <= 7; i++) { var k = (d + i) % 7; if (HORARIO[k]) { msg += ' · ' + tx('abre') + tx('dia')[k].toLowerCase() + ' ' + HORARIO[k][0]; break; } }
     }
     est.querySelector('span').textContent = msg;
   }
@@ -172,7 +173,7 @@
     todo();
   });
 
-  $('#tabs').addEventListener('click', function (e) {
+  if ($('#tabs')) $('#tabs').addEventListener('click', function (e) {
     var b = e.target.closest('button'); if (!b) return;
     var el = document.getElementById('c-' + b.dataset.c);
     window.scrollTo({ top: el.getBoundingClientRect().top + window.scrollY - 128, behavior: 'smooth' });
@@ -180,7 +181,7 @@
   window.addEventListener('scroll', function () {
     var act = CARTA[0].id;
     CARTA.forEach(function (c) { var el = document.getElementById('c-' + c.id); if (el && el.getBoundingClientRect().top < 170) act = c.id; });
-    $('#tabs').querySelectorAll('button').forEach(function (b) {
+    ($('#tabs') ? $('#tabs').querySelectorAll('button') : []).forEach(function (b) {
       var on = b.dataset.c === act;
       if (on && b.getAttribute('aria-pressed') !== 'true') { var tb = $('#tabs'); tb.scrollTo({ left: b.offsetLeft - tb.clientWidth / 2 + b.clientWidth / 2, behavior: 'smooth' }); }
       b.setAttribute('aria-pressed', String(on));
@@ -192,5 +193,5 @@
   }, { threshold: .12 }) : null;
   document.querySelectorAll('.rv').forEach(function (el) { io ? io.observe(el) : el.classList.add('on'); });
 
-  $('#y').textContent = new Date().getFullYear();
+  if ($('#y')) $('#y').textContent = new Date().getFullYear();
 })();
