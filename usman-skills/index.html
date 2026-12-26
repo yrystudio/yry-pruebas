@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'">
+<meta name="robots" content="noindex">
+<title>Usman Kebab · Döner y dürüm halal en Arrecife</title>
+<meta name="description" content="Usman Kebab: döner, dürüm y platos de kebab con carne halal en Arrecife. Tres locales, abiertos todos los días de 12:00 a 00:00.">
+<meta name="theme-color" content="#9b1b1e">
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<link rel="preload" href="fuentes/gillius-cond.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="css/estilo.css?v=1">
+</head>
+<body>
+<a class="salta" href="#carta" data-i="saltar">Ir a la carta</a>
+<header class="top"><div class="wrap top-in">
+<a class="marca" href="#"><img src="img/logo.svg" alt="Usman Döner" width="170" height="29"></a>
+<nav class="nav" aria-label="Secciones"><a href="#carta" data-i="carta">Carta</a><a href="#donde" data-i="donde">Dónde estamos</a></nav>
+<div class="langs" role="group" aria-label="Idioma"><button type="button" data-l="es" aria-pressed="true" lang="es">ES</button><button type="button" data-l="en" aria-pressed="false" lang="en">EN</button><button type="button" data-l="fr" aria-pressed="false" lang="fr">FR</button><button type="button" data-l="de" aria-pressed="false" lang="de">DE</button></div>
+</div></header>
+
+<main>
+<section class="hero"><div class="wrap hero-in">
+<div class="hero-t">
+<h1 class="logo-h"><img src="img/logo.svg" alt="Usman Döner, The Best Quality Food" width="1089" height="185" fetchpriority="high"></h1>
+<p class="lead" data-tr='{"es":"Döner, dürüm y platos de kebab con carne halal, de 12:00 a 00:00 todos los días.","en":"Döner, dürüm and kebab plates with halal meat, 12:00 to 00:00 every day.","fr":"Döner, dürüm et assiettes kebab à la viande halal, de 12h à minuit tous les jours.","de":"Döner, Dürüm und Kebab-Teller mit Halal-Fleisch, täglich von 12:00 bis 00:00."}'>Döner, dürüm y platos de kebab con carne halal, de 12:00 a 00:00 todos los días.</p>
+<div class="tickets" role="group" aria-label="Elige tu local">
+<button type="button" data-loc="0" aria-pressed="true"><b>León y Castillo</b><span>C. León y Castillo, 84</span></button>
+<button type="button" data-loc="1" aria-pressed="false"><b>Rambla Medular</b><span>Rambla Medular, 75</span></button>
+<button type="button" data-loc="2" aria-pressed="false"><b>Reducto</b><span>C. Manolo Millares, 103</span></button>
+</div>
+<p class="est js-est"></p>
+<div class="bts"><a class="btn btn-a js-tel" href="#donde"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span class="js-tel-t">828 71 32 95</span></a><a class="btn js-mapa" href="#donde" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg><span data-i="llegar">Cómo llegar</span></a></div>
+</div>
+<figure class="hero-f"><img src="img/portada.jpg" alt="Dürüm de Usman Kebab con carne, lechuga, tomate y cebolla" width="1079" height="1157"></figure>
+</div></section>
+
+<section class="carta" id="carta"><div class="wrap">
+<div class="carta-h"><h2 data-i="carta">Carta</h2><p data-tr='{"es":"Todo en el pincho, del 1 al 12. Pide por el número.","en":"Everything on the skewer, 1 to 12. Order by number.","fr":"Tout sur la broche, du 1 au 12. Commandez par numéro.","de":"Alles am Spieß, von 1 bis 12. Bestellen Sie nach Nummer."}'>Todo en el pincho, del 1 al 12. Pide por el número.</p></div>
+<div class="pincho" id="pincho">
+<div class="cono" aria-hidden="true"><svg viewBox="0 0 120 150"><path class="c-palo" d="M60 0v150"/><path class="c-cono" d="M22 26h76l-14 98H36z"/><defs><clipPath id="cc"><path d="M22 26h76l-14 98H36z"/></clipPath></defs><g clip-path="url(#cc)"><g class="c-rayas"><path d="M10 6h100"/><path d="M10 26h100"/><path d="M10 46h100"/><path d="M10 66h100"/><path d="M10 86h100"/><path d="M10 106h100"/><path d="M10 126h100"/><path d="M10 146h100"/></g></g></svg></div>
+<ol class="rodajas" id="rodajas"></ol>
+</div>
+<p class="carta-nota" data-tr='{"es":"Solo carne +1 €, XXL +1,50 €, queso +0,50 €, sin lechuga +1 €. Toda nuestra carne es halal.","en":"Meat only +€1, XXL +€1.50, cheese +€0.50, no lettuce +€1. All our meat is halal.","fr":"Viande seule +1 €, XXL +1,50 €, fromage +0,50 €, sans salade +1 €. Toute notre viande est halal.","de":"Nur Fleisch +1 €, XXL +1,50 €, Käse +0,50 €, ohne Salat +1 €. Unser ganzes Fleisch ist halal."}'>Solo carne +1 €, XXL +1,50 €, queso +0,50 €, sin lechuga +1 €. Toda nuestra carne es halal.</p>
+</div></section>
+
+<section class="fotos" aria-label="Fotos"><div class="tira">
+<img src="img/foto-1.jpg" alt="Tres kebabs de Usman con carne y verduras" width="1080" height="1080" loading="lazy">
+<img src="img/foto-2.jpg" alt="Cinco dürüm de Usman abiertos en la mesa" width="1080" height="607" loading="lazy">
+<img src="img/foto-7.jpg" alt="Döner kebab con patatas fritas y refrescos" width="1200" height="1604" loading="lazy">
+<img src="img/foto-6.jpg" alt="Dos dürüm de pollo sobre tabla de madera" width="1200" height="1500" loading="lazy">
+<img src="img/foto-3.jpg" alt="El local de Usman Kebab por dentro" width="1200" height="900" loading="lazy">
+</div></section>
+
+<section class="donde" id="donde"><div class="wrap">
+<div class="carta-h"><h2 data-i="donde">Dónde estamos</h2><p data-tr='{"es":"Tres locales en Arrecife, los tres abiertos todos los días.","en":"Three places in Arrecife, all open every day.","fr":"Trois adresses à Arrecife, ouvertes tous les jours.","de":"Drei Lokale in Arrecife, alle täglich geöffnet."}'>Tres locales en Arrecife, los tres abiertos todos los días.</p></div>
+<div class="locs" id="locs"></div>
+</div></section>
+
+<section class="resenas"><div class="wrap res-in">
+<div><h2 data-i="resT">¿Te ha gustado?</h2><p data-i="resD">Tu reseña en Google nos ayuda muchísimo.</p></div>
+<div class="bts"><a class="btn btn-a js-resena" href="#" target="_blank" rel="noopener" data-i="resB">Escribir una reseña</a><a class="btn js-verres" href="#" target="_blank" rel="noopener" data-i="resV">Ver las reseñas</a></div>
+</div></section>
+</main>
+<footer class="pie"><div class="wrap pie-in">
+<img src="img/logo.svg" alt="Usman Döner" width="1089" height="185" loading="lazy">
+<p>© <span id="y">2026</span> Usman Kebab, Arrecife</p>
+</div></footer>
+<script src="js/datos.js"></script>
+<script src="js/app.js"></script>
+<script src="js/asador.js"></script>
+</body>
+</html>

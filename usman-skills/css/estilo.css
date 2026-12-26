@@ -1,0 +1,134 @@
+@import url("./base.css?v=1");
+/* Tema propio «Pared de azulejos» (theme-factory, tema a medida): el azulejo blanco y la junta gris de la pared de un kebab, el rojo y el amarillo del logo de Usman, y el carbón del asador.
+ * Diseño (frontend-design): lo memorable es el pincho, la carta ensartada en el asador del logo; todo lo demás, sobrio. Alineación: texto a la izquierda, el pincho centrado. */
+:root {
+  --azulejo: #f3f6f3; --junta: #dde2dd; --rojo: #9b1b1e; --rojo-2: #7d1517; --amarillo: #f4c21b; --carbon: #1e1b1a; --carbon-2: #4b4542; --lechuga: #2f7a33; --blanco: #fbfcfb;
+  --local: var(--rojo); --local-ink: var(--blanco);
+  --f-cartel: "Gillius ADF No2 Cond", "Arial Narrow", sans-serif; --f-texto: "Albert Sans", system-ui, sans-serif;
+  --container: 1180px; --gutter: clamp(16px, 4vw, 48px);
+  --s1: 4px; --s2: 8px; --s3: 12px; --s4: 16px; --s5: 24px; --s6: 40px; --s7: 64px; --s8: 96px;
+  --r-btn: 999px; --r-card: 18px;
+  /* nombres que usa base.css */
+  --color-paper: var(--azulejo); --color-ink: var(--carbon); --color-muted: var(--carbon-2); --color-accent: var(--rojo); --color-focus: var(--rojo);
+  --font-body: var(--f-texto); --font-display: var(--f-cartel); --text-md: 1.0625rem; --space-3xl: 96px;
+}
+[data-local="1"] { --local: var(--carbon); --local-ink: var(--blanco); }
+[data-local="2"] { --local: var(--amarillo); --local-ink: var(--carbon); }
+@font-face { font-family: "Gillius ADF No2 Cond"; src: url("../fuentes/gillius-cond.woff") format("woff"); font-weight: 700; font-display: swap; }
+@font-face { font-family: "Albert Sans"; src: url("../fuentes/albertsans.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
+
+body { background-color: var(--azulejo); background-image: linear-gradient(var(--junta) 1px, transparent 1px), linear-gradient(90deg, var(--junta) 1px, transparent 1px); background-size: 56px 56px; color: var(--carbon); }
+.wrap { width: 100%; max-width: var(--container); margin-inline: auto; padding-inline: var(--gutter); }
+.salta { position: absolute; left: var(--s4); top: -100px; z-index: 50; background: var(--carbon); color: var(--blanco); padding: var(--s2) var(--s4); border-radius: var(--r-btn); }
+.salta:focus-visible { top: var(--s4); }
+h1, h2, h3 { margin: 0; }
+h2 { font-family: var(--f-cartel); font-weight: 700; font-size: clamp(2.75rem, 5vw + 1rem, 5rem); line-height: 0.95; color: var(--carbon); }
+
+/* barra */
+.top { position: sticky; top: 0; z-index: 30; background: var(--carbon); color: var(--blanco); border-bottom: 4px solid var(--local); transition: border-color 0.4s; }
+.top-in { display: flex; align-items: center; gap: var(--s5); min-height: 64px; }
+.marca img { width: 160px; height: auto; }
+.nav { display: flex; gap: var(--s5); margin-left: auto; }
+.nav a { text-decoration: none; font-weight: 600; font-size: 0.9375rem; }
+.nav a:hover { text-decoration: underline; }
+.langs { display: flex; gap: 2px; }
+.langs button { min-width: 36px; min-height: 36px; border: 0; background: transparent; font-weight: 600; font-size: 0.875rem; color: var(--junta); cursor: pointer; border-radius: var(--r-btn); }
+.langs button[aria-pressed="true"] { color: var(--blanco); text-decoration: underline; text-underline-offset: 0.3em; }
+
+/* botones */
+.bts { display: flex; flex-wrap: wrap; gap: var(--s3); }
+.btn { display: inline-flex; align-items: center; gap: var(--s2); min-height: 52px; padding: 0 var(--s5); border-radius: var(--r-btn); border: 2px solid var(--carbon); background: var(--blanco); color: var(--carbon); font-weight: 700; text-decoration: none; transition: transform 0.12s; }
+.btn svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.btn:hover { transform: translateY(-2px); }
+.btn-a { background: var(--local); border-color: var(--local); color: var(--local-ink); transition: transform 0.12s, background-color 0.4s, color 0.4s; }
+
+/* portada */
+.hero { padding-block: var(--s7) var(--s8); }
+.hero-in { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr); gap: var(--s7); align-items: center; }
+.logo-h { padding: var(--s6) var(--s6) var(--s5); border-radius: var(--r-card); background: var(--carbon); }
+.logo-h img { width: 100%; height: auto; }
+.lead { margin-top: var(--s5); font-size: 1.25rem; max-width: 36ch; }
+.tickets { margin-top: var(--s6); display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s2); }
+.tickets button { display: grid; gap: 2px; text-align: left; padding: var(--s3) var(--s4); border: 2px solid var(--carbon); border-radius: 12px; background: var(--blanco); color: var(--carbon); cursor: pointer; transition: background-color 0.4s, color 0.4s, border-color 0.4s; }
+.tickets b { font-family: var(--f-cartel); font-size: 1.5rem; line-height: 1.05; }
+.tickets span { font-size: 0.8125rem; color: var(--carbon-2); }
+.tickets button[aria-pressed="true"] { background: var(--local); border-color: var(--local); color: var(--local-ink); }
+.tickets button[aria-pressed="true"] span { color: inherit; }
+.tickets button:hover:not([aria-pressed="true"]) { background: var(--azulejo); }
+.est { margin-block: var(--s4); font-weight: 700; color: var(--carbon-2); }
+.est.on { color: var(--lechuga); }
+.hero-f { margin: 0; padding: var(--s3); background: var(--blanco); border: 2px solid var(--junta); border-radius: var(--r-card); }
+.hero-f img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 10px; }
+
+/* el pincho */
+.carta { padding-block: var(--s7); background: var(--blanco); border-block: 2px solid var(--junta); }
+.carta-h { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: var(--s3) var(--s6); margin-bottom: var(--s6); }
+.carta-h p { font-size: 1.125rem; color: var(--carbon-2); max-width: 44ch; }
+.pincho { position: relative; }
+.pincho::before { content: ""; position: absolute; left: 50%; top: 120px; bottom: 0; width: 6px; translate: -50% 0; border-radius: 3px; background: var(--carbon-2); }
+.cono { width: 120px; margin: 0 auto; }
+.cono svg { width: 100%; height: auto; display: block; overflow: visible; }
+.c-palo { stroke: var(--carbon-2); stroke-width: 6; stroke-linecap: round; }
+.c-cono { fill: var(--amarillo); }
+.c-rayas path { stroke: var(--blanco); stroke-width: 5; stroke-linecap: round; opacity: 0.85; }
+.rodajas { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--s4); position: relative; }
+.rodaja { position: relative; width: calc(50% - 44px); display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: var(--s4); align-items: center; padding: var(--s4) var(--s5); border-radius: var(--r-card); background: var(--azulejo); border: 2px solid var(--junta); }
+.rodaja.izq { justify-self: start; }
+.rodaja.der { justify-self: end; }
+.rodaja::after { content: ""; position: absolute; top: 50%; width: 44px; height: 6px; translate: 0 -50%; background: var(--carbon-2); }
+.rodaja.izq::after { right: -46px; border-radius: 0 3px 3px 0; }
+.rodaja.der::after { left: -46px; border-radius: 3px 0 0 3px; }
+.r-num { display: grid; place-items: center; width: 56px; height: 56px; border-radius: 50%; background: var(--rojo); color: var(--blanco); font-family: var(--f-cartel); font-size: 1.75rem; font-variant-numeric: tabular-nums; }
+.r-txt h3 { font-size: 1.125rem; font-weight: 800; line-height: 1.2; }
+.r-txt p { font-size: 0.875rem; color: var(--carbon-2); margin-top: 2px; }
+.r-pr { font-family: var(--f-cartel); font-size: 2rem; line-height: 1; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.r-prs { display: flex; gap: var(--s3); }
+.r-prs span { display: grid; text-align: right; }
+.r-prs small { font-family: var(--f-texto); font-size: 0.75rem; color: var(--carbon-2); }
+.carta-nota { margin-top: var(--s6); color: var(--carbon-2); max-width: 70ch; }
+
+/* fotos */
+.fotos { padding-block: var(--s7); overflow: hidden; }
+.tira { display: flex; gap: var(--s4); overflow-x: auto; scroll-snap-type: x mandatory; padding-inline: var(--gutter); scrollbar-width: none; }
+.tira::-webkit-scrollbar { display: none; }
+.tira img { flex: none; width: min(70vw, 340px); aspect-ratio: 4 / 5; object-fit: cover; border-radius: var(--r-card); border: 6px solid var(--blanco); scroll-snap-align: start; }
+
+/* locales */
+.donde { padding-block: var(--s7); }
+.locs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s4); }
+.loc { display: grid; gap: var(--s2); padding: var(--s5); border-radius: var(--r-card); background: var(--blanco); border: 2px solid var(--junta); }
+.loc h3 { font-family: var(--f-cartel); font-size: 1.875rem; line-height: 1; }
+.loc-d { color: var(--carbon-2); }
+.loc .acts { display: grid; gap: var(--s2); margin-top: var(--s2); }
+.loc .btn { justify-content: center; min-height: 46px; }
+.loc .btn-a { background: var(--rojo); border-color: var(--rojo); color: var(--blanco); }
+.loc-r a { font-size: 0.875rem; color: var(--carbon-2); }
+
+/* reseñas y pie */
+.resenas { padding-block: var(--s7); background: var(--local); color: var(--local-ink); transition: background-color 0.4s, color 0.4s; }
+.res-in { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--s5); }
+.res-in h2 { color: inherit; font-size: clamp(2.25rem, 3vw + 1rem, 3.5rem); }
+.resenas .btn { background: transparent; border-color: currentColor; color: inherit; }
+.resenas .btn-a { background: var(--local-ink); border-color: var(--local-ink); color: var(--local); }
+.pie { padding-block: var(--s6); background: var(--carbon); }
+.pie-in { display: grid; justify-items: center; gap: var(--s3); text-align: center; color: var(--junta); font-size: 0.875rem; }
+.pie img { width: min(100%, 360px); height: auto; }
+
+@media (max-width: 60rem) {
+  .hero-in { grid-template-columns: minmax(0, 1fr); }
+  .hero-f { max-width: 460px; }
+  .locs { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 40rem) {
+  .nav { display: none; }
+  .langs { margin-left: auto; }
+  .tickets { grid-template-columns: minmax(0, 1fr); }
+  .logo-h { padding: var(--s5) var(--s4) var(--s4); }
+  .pincho::before { left: 18px; }
+  .cono { margin: 0; width: 42px; }
+  .rodaja, .rodaja.der, .rodaja.izq { width: auto; margin-left: 44px; justify-self: stretch; grid-template-columns: auto minmax(0, 1fr); padding: var(--s3) var(--s4); }
+  .rodaja.izq::after, .rodaja.der::after { left: -28px; right: auto; width: 26px; border-radius: 3px 0 0 3px; }
+  .r-num { width: 44px; height: 44px; font-size: 1.375rem; }
+  .r-pr { grid-column: 2; font-size: 1.625rem; }
+}
+@media (prefers-reduced-motion: reduce) { .btn, .tickets button, .top, .resenas { transition: none; } }
