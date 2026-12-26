@@ -132,7 +132,7 @@ a { color: inherit; }
 
 /* cómo pedir */
 .pedir { padding-block: var(--s7); }
-.pedir-in { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr); gap: var(--s7); align-items: center; }
+.pedir-in { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--s7); align-items: center; }
 .pasos { margin: var(--s5) 0 0; padding: 0; list-style: none; counter-reset: paso; display: grid; gap: var(--s4); }
 .pasos li { counter-increment: paso; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: var(--s4); align-items: start; font-size: 1.1875rem; max-width: 44ch; color: var(--crema-2); }
 .pasos li::before { content: counter(paso); display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; border: 2px solid var(--amarillo); color: var(--amarillo); font-family: var(--f-cartel); font-size: 1.5rem; }
