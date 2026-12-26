@@ -24,6 +24,39 @@ body { background-color: var(--azulejo-t); color: var(--carbon); transition: bac
 h1, h2, h3 { margin: 0; }
 h2 { font-family: var(--f-cartel); font-weight: 700; font-size: clamp(2.75rem, 5vw + 1rem, 5rem); line-height: 0.95; color: var(--carbon); }
 
+/* capas de fondo de prueba */
+.fcapa { position: fixed; inset: 0; z-index: -1; pointer-events: none; overflow: hidden; }
+.fcapa svg { width: 100%; height: 100%; display: block; }
+.f-asador-c svg { position: absolute; left: 50%; translate: -50% 0; top: 4vh; width: auto; height: 92vh; opacity: 0.38; }
+.a-palo { stroke: var(--c2); stroke-width: 8; stroke-linecap: round; }
+.a-cono { fill: var(--c); }
+.a-rayas path { fill: none; stroke: var(--c2); stroke-width: 5; opacity: 0.45; }
+.a-base { stroke: var(--c2); stroke-width: 8; stroke-linecap: round; }
+.m-calles path { fill: none; stroke: var(--c); stroke-width: 10; stroke-linecap: round; }
+.m-calles .m-costa { stroke-dasharray: 2 16; stroke-width: 6; }
+.m-pin circle { fill: var(--c); }
+.m-pin.on circle { fill: var(--c2); }
+.m-pin .m-c { fill: var(--blanco); }
+.m-pin text { font: 700 22px var(--f-texto); fill: var(--c); text-anchor: middle; }
+.m-pin.on text { fill: var(--c2); font-size: 28px; }
+.f-ticket .carta, .f-ticket .donde { position: relative; }
+.f-ticket .carta::before, .f-ticket .carta::after { content: ""; position: absolute; left: 0; right: 0; height: 14px; background: linear-gradient(135deg, var(--blanco) 7px, transparent 0) 0 0 / 14px 14px, linear-gradient(225deg, var(--blanco) 7px, transparent 0) 0 0 / 14px 14px; }
+.f-ticket .carta::before { top: -14px; rotate: 180deg; }
+.f-ticket .carta::after { bottom: -14px; }
+.f-ticket .carta { border-block: 0; border-top: 0; }
+.f-ticket .carta-h { border-bottom: 2px dashed var(--c); padding-bottom: var(--s4); }
+.f-humo-c span { position: absolute; bottom: -30vh; width: 34vw; height: 34vw; border-radius: 50%; background: radial-gradient(circle, var(--c2, var(--c)) 0, transparent 66%); opacity: 0; filter: blur(14px); animation: humo 18s linear infinite; }
+.f-humo-c .h0 { left: 2%; animation-delay: 0s; } .f-humo-c .h1 { left: 22%; animation-delay: -3s; width: 26vw; height: 26vw; } .f-humo-c .h2 { left: 48%; animation-delay: -6s; } .f-humo-c .h3 { left: 70%; animation-delay: -9s; width: 28vw; height: 28vw; } .f-humo-c .h4 { left: 84%; animation-delay: -12s; } .f-humo-c .h5 { left: 34%; animation-delay: -15s; width: 22vw; height: 22vw; } .f-humo-c .h6 { left: 60%; animation-delay: -1.5s; }
+@keyframes humo { 0% { transform: translateY(0) scale(0.6); opacity: 0; } 20% { opacity: 0.55; } 100% { transform: translateY(-140vh) scale(1.4); opacity: 0; } }
+.f-neon { background-color: var(--carbon); }
+.f-neon .lead, .f-neon .carta-h p, .f-neon .donde h2, .f-neon .donde .carta-h p { color: var(--blanco); }
+.f-neon .est { color: #8fe08f; }
+.f-neon-c svg g { fill: none; stroke: var(--c); stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; filter: drop-shadow(0 0 4px var(--c)) drop-shadow(0 0 12px var(--c)); }
+.f-neon-c .n-b { animation: parpadeo 6s infinite; }
+.f-neon-c .n-c { animation: parpadeo 9s infinite 2s; }
+@keyframes parpadeo { 0%, 92%, 100% { opacity: 1; } 93% { opacity: 0.2; } 95% { opacity: 1; } 96% { opacity: 0.4; } }
+@media (prefers-reduced-motion: reduce) { .f-humo-c span, .f-neon-c g { animation: none; } .f-humo-c span { opacity: 0.6; } }
+
 /* barra */
 .top { position: sticky; top: 0; z-index: 30; background: var(--carbon); color: var(--blanco); border-bottom: 4px solid var(--local); transition: border-color 0.4s; }
 .top-in { display: flex; align-items: center; gap: var(--s5); min-height: 64px; }
