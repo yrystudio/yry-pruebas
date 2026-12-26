@@ -24,17 +24,6 @@ body { background-color: var(--azulejo-t); color: var(--carbon); transition: bac
 h1, h2, h3 { margin: 0; }
 h2 { font-family: var(--f-cartel); font-weight: 700; font-size: clamp(2.75rem, 5vw + 1rem, 5rem); line-height: 0.95; color: var(--carbon); }
 
-/* fondo: el nombre del local en movimiento */
-.fondo { position: fixed; inset: 0; z-index: -1; overflow: hidden; display: grid; align-content: start; rotate: -6deg; scale: 1.25; pointer-events: none; }
-.fila { white-space: nowrap; line-height: 1; }
-.fila-in { display: inline-flex; animation: fila var(--d, 80s) linear infinite; }
-.fila.al-reves .fila-in { animation-direction: reverse; }
-.fila:nth-child(4n+1) { --d: 70s; } .fila:nth-child(4n+2) { --d: 82s; } .fila:nth-child(4n+3) { --d: 94s; } .fila:nth-child(4n) { --d: 106s; }
-.fila span { font-family: var(--f-cartel); font-weight: 700; font-size: clamp(2.5rem, 4vw + 1rem, 4.5rem); padding: 0.12em 0.4em; color: var(--linea); transition: color 0.4s; }
-.fila:nth-child(3n) span { color: transparent; -webkit-text-stroke: 2px var(--linea); }
-@keyframes fila { to { transform: translateX(-50%); } }
-@media (prefers-reduced-motion: reduce) { .fila-in { animation: none; } }
-
 /* barra */
 .top { position: sticky; top: 0; z-index: 30; background: var(--carbon); color: var(--blanco); border-bottom: 4px solid var(--local); transition: border-color 0.4s; }
 .top-in { display: flex; align-items: center; gap: var(--s5); min-height: 64px; }
