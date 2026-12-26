@@ -517,3 +517,23 @@ h1 { hyphens: manual; }
 .gl img { aspect-ratio: 4 / 3; height: auto; border-radius: var(--space-sm); }
 .gl figcaption { position: static; padding: 0; background: none; border-radius: 0; color: var(--color-ink); font-size: var(--text-sm); font-weight: 600; }
 .gl { aspect-ratio: auto; border-radius: 0; }
+
+/* botones con esquinas (no en píldora) y pequeños retoques de acabado */
+:root { --rb: 10px; --radius-pill: 10px; --radius-btn: 10px; }
+.btn, .top-cta, .pd-add, .pd-back, .pd-pn, .pd-nb, .pd-q, .chip, .pd-tools .chip, .langs, .langs button, .cart-bar, .pd-bar, .pd-gps, .pd-how .pd-op, .tag { border-radius: var(--radius-btn); }
+.langs button { border-radius: calc(var(--radius-btn) - 3px); }
+.pd-q button { border-radius: calc(var(--radius-btn) - 3px); }
+.pd-bar { border-radius: calc(var(--radius-btn) + 2px); }
+.pd-tools input, .pd-search, input[type="search"] { border-radius: var(--radius-btn); }
+.pd-add, .btn, .chip, .top-cta { transition: background-color .15s ease, color .15s ease, border-color .15s ease; }
+@media (hover: hover) {
+  .pd-add:hover { background: var(--color-ink); color: var(--color-paper); border-color: var(--color-ink); }
+  .chip:hover { border-color: var(--color-accent); }
+}
+.pd-f b, .pd-ls li > b, .pd-tt dd { font-variant-numeric: tabular-nums; }
+.pd-cat { padding-bottom: var(--space-sm); }
+
+/* sin foto: se deja el hueco para que todos los nombres queden alineados */
+.pd-it:has(.pd-noimg) { grid-template-columns: 96px minmax(0, 1fr); }
+.pd-it .pd-noimg { display: block; width: 96px; height: 96px; visibility: hidden; }
+@media (max-width: 480px) { .pd-it:has(.pd-noimg) { grid-template-columns: minmax(0, 1fr); } .pd-it .pd-noimg { display: none; } }
