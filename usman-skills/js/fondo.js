@@ -2,7 +2,7 @@
 (function () {
   'use strict';
   var COL = ['#e6bcbc', '#cfc9c5', '#ecd27a'];
-  var FUERTE = ['#9b1b1e', '#1e1b1a', '#c99a00'];
+  var FUERTE = ['#c8282c', '#d8c9b6', '#f4c21b'];
   var tipo = (new URLSearchParams(location.search).get('fondo') || 'humo').toLowerCase();
   var B = document.body, H = document.documentElement;
   B.classList.add('f-' + tipo);
